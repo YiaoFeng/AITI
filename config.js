@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 start_all.py 自动写入，不要手改 */
-window.QUIZ_API = 'https://technique-staffing-lat-archived.trycloudflare.com';
+window.QUIZ_API = 'https://tag-blackberry-agreement-evaluating.trycloudflare.com';
