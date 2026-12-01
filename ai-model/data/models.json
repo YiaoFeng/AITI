@@ -1,11 +1,11 @@
 {
  "version": "1.1",
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261130",
-  "boards_as_of": "20261201"
+  "usage_as_of": "20261201",
+  "boards_as_of": "20261202"
  },
  "dims": [
   "reasoning",
@@ -23,7 +23,7 @@
   "privacy": "由 本土化 70% + API稳定性 30% 推算（榜单无独立隐私维度）",
   "creative": "由 中文能力 45% + 实际调用 30% + 趋势热度 25% 推算（榜单无独立创意维度）"
  },
- "count": 127,
+ "count": 128,
  "models": [
   {
    "name": "GPT-6 Astra",
@@ -109,10 +109,10 @@
    },
    "hot": {
     "rank": 1,
-    "score": 89.71,
-    "as_of": "20261130",
-    "change": 59.0,
-    "days": 75
+    "score": 90.0,
+    "as_of": "20261201",
+    "change": 59.5,
+    "days": 76
    },
    "open": {
     "open": true,
@@ -163,10 +163,10 @@
    },
    "hot": {
     "rank": 3,
-    "score": 27.24,
-    "as_of": "20261130",
-    "change": 397.1,
-    "days": 67
+    "score": 35.83,
+    "as_of": "20261201",
+    "change": 553.8,
+    "days": 68
    },
    "power": 88
   },
@@ -248,7 +248,13 @@
     "编程": 8,
     "Agent": 13,
     "科学": 12,
-    "中文写作": 4
+    "中文写作": 4,
+    "调用量": 25
+   },
+   "hot": {
+    "rank": 25,
+    "score": 0.8,
+    "as_of": "20261201"
    },
    "power": 87
   },
@@ -290,14 +296,14 @@
     "Agent": 7,
     "科学": 1,
     "中文写作": 5,
-    "调用量": 16
+    "调用量": 22
    },
    "hot": {
-    "rank": 16,
-    "score": 2.45,
-    "as_of": "20261130",
-    "change": -39.8,
-    "days": 10
+    "rank": 22,
+    "score": 1.2,
+    "as_of": "20261201",
+    "change": -70.5,
+    "days": 11
    },
    "power": 87
   },
@@ -339,14 +345,14 @@
     "Agent": 3,
     "科学": 2,
     "中文写作": 1,
-    "调用量": 22
+    "调用量": 16
    },
    "hot": {
-    "rank": 22,
-    "score": 1.49,
-    "as_of": "20261130",
-    "change": 1.4,
-    "days": 4
+    "rank": 16,
+    "score": 1.95,
+    "as_of": "20261201",
+    "change": 32.7,
+    "days": 5
    },
    "power": 87
   },
@@ -435,10 +441,10 @@
    },
    "hot": {
     "rank": 13,
-    "score": 4.27,
-    "as_of": "20261130",
-    "change": -27.4,
-    "days": 55
+    "score": 6.18,
+    "as_of": "20261201",
+    "change": 5.1,
+    "days": 56
    },
    "power": 86
   },
@@ -480,14 +486,14 @@
     "Agent": 10,
     "科学": 5,
     "中文写作": 7,
-    "调用量": 24
+    "调用量": 23
    },
    "hot": {
-    "rank": 24,
-    "score": 0.85,
-    "as_of": "20261130",
-    "change": -67.7,
-    "days": 4
+    "rank": 23,
+    "score": 1.06,
+    "as_of": "20261201",
+    "change": -59.7,
+    "days": 5
    },
    "power": 86
   },
@@ -533,10 +539,10 @@
    },
    "hot": {
     "rank": 19,
-    "score": 1.66,
-    "as_of": "20261130",
-    "change": -7.3,
-    "days": 19
+    "score": 1.78,
+    "as_of": "20261201",
+    "change": -0.6,
+    "days": 20
    },
    "power": 86
   },
@@ -775,14 +781,14 @@
    },
    "boards": {
     "开源": 11,
-    "调用量": 5
+    "调用量": 4
    },
    "hot": {
-    "rank": 5,
-    "score": 19.95,
-    "as_of": "20261130",
-    "change": -52.9,
-    "days": 67
+    "rank": 4,
+    "score": 20.96,
+    "as_of": "20261201",
+    "change": -50.5,
+    "days": 68
    },
    "open": {
     "open": true,
@@ -830,10 +836,10 @@
    },
    "hot": {
     "rank": 2,
-    "score": 35.78,
-    "as_of": "20261130",
-    "change": 442.9,
-    "days": 67
+    "score": 44.41,
+    "as_of": "20261201",
+    "change": 573.9,
+    "days": 68
    },
    "power": 84
   },
@@ -876,14 +882,14 @@
     "科学": 10,
     "文档": 20,
     "中文写作": 29,
-    "调用量": 9
+    "调用量": 6
    },
    "hot": {
-    "rank": 9,
-    "score": 8.59,
-    "as_of": "20261130",
-    "change": 268.7,
-    "days": 55
+    "rank": 6,
+    "score": 15.77,
+    "as_of": "20261201",
+    "change": 576.8,
+    "days": 56
    },
    "power": 84
   },
@@ -1039,15 +1045,7 @@
     "科学": 25,
     "文档": 1,
     "中文写作": 23,
-    "开源": 2,
-    "调用量": 27
-   },
-   "hot": {
-    "rank": 27,
-    "score": 0.06,
-    "as_of": "20261130",
-    "change": -98.8,
-    "days": 75
+    "开源": 2
    },
    "open": {
     "open": true,
@@ -1132,14 +1130,14 @@
     "科学": 28,
     "文档": 30,
     "中文写作": 20,
-    "调用量": 12
+    "调用量": 11
    },
    "hot": {
-    "rank": 12,
-    "score": 6.24,
-    "as_of": "20261130",
-    "change": 41.5,
-    "days": 75
+    "rank": 11,
+    "score": 7.06,
+    "as_of": "20261201",
+    "change": 60.1,
+    "days": 76
    },
    "power": 83
   },
@@ -1175,14 +1173,14 @@
     "科学": 26,
     "文档": 14,
     "中文写作": 18,
-    "调用量": 23
+    "调用量": 21
    },
    "hot": {
-    "rank": 23,
-    "score": 1.25,
-    "as_of": "20261130",
-    "change": -54.5,
-    "days": 75
+    "rank": 21,
+    "score": 1.22,
+    "as_of": "20261201",
+    "change": -55.6,
+    "days": 76
    },
    "power": 83
   },
@@ -1265,14 +1263,14 @@
     "科学": 24,
     "文档": 21,
     "中文写作": 30,
-    "调用量": 6
+    "调用量": 5
    },
    "hot": {
-    "rank": 6,
-    "score": 13.82,
-    "as_of": "20261130",
-    "change": 115.6,
-    "days": 46
+    "rank": 5,
+    "score": 15.78,
+    "as_of": "20261201",
+    "change": 146.2,
+    "days": 47
    },
    "power": 83
   },
@@ -1496,10 +1494,10 @@
    },
    "hot": {
     "rank": 18,
-    "score": 1.94,
-    "as_of": "20261130",
-    "change": -57.5,
-    "days": 32
+    "score": 1.84,
+    "as_of": "20261201",
+    "change": -59.6,
+    "days": 33
    },
    "power": 82
   },
@@ -1581,10 +1579,10 @@
    },
    "hot": {
     "rank": 15,
-    "score": 2.84,
-    "as_of": "20261130",
-    "change": -16.7,
-    "days": 67
+    "score": 2.8,
+    "as_of": "20261201",
+    "change": -17.9,
+    "days": 68
    },
    "open": {
     "open": true,
@@ -1694,7 +1692,7 @@
     "in": 1.0,
     "out": 2.7,
     "blended": 1.425,
-    "ctx": 1000000
+    "ctx": 262144
    },
    "boards": {
     "文档": 2,
@@ -1911,10 +1909,10 @@
    },
    "hot": {
     "rank": 17,
-    "score": 1.97,
-    "as_of": "20261130",
-    "change": -82.8,
-    "days": 40
+    "score": 1.92,
+    "as_of": "20261201",
+    "change": -83.2,
+    "days": 41
    },
    "power": 80
   },
@@ -1933,7 +1931,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "SciCode 56.8，HLE 43.5",
    "updated_at": "2026-10-23",
    "price": {
@@ -1966,20 +1964,20 @@
    "brief": "Legal Research 28.9，HLE-Diamond 12.8",
    "updated_at": "2026-10-28",
    "price": {
-    "in": 0.3,
+    "in": 0.25,
     "out": 1.0,
-    "blended": 0.475,
+    "blended": 0.4375,
     "ctx": 1048576
    },
    "boards": {
-    "调用量": 4
+    "调用量": 7
    },
    "hot": {
-    "rank": 4,
-    "score": 20.58,
-    "as_of": "20261130",
-    "change": 547.2,
-    "days": 43
+    "rank": 7,
+    "score": 14.39,
+    "as_of": "20261201",
+    "change": 352.5,
+    "days": 44
    },
    "power": 80
   },
@@ -2161,7 +2159,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "HLE 43.6，SciCode 52.0",
    "updated_at": "2026-09-18",
    "power": 79
@@ -2192,9 +2190,9 @@
     "why": "思考模式更慢更贵，长文本场景未必用得上"
    },
    "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "blended": 1.2,
+    "in": 0.63,
+    "out": 3.5,
+    "blended": 1.3475,
     "ctx": 262144
    },
    "boards": {
@@ -2326,7 +2324,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "SciCode 47.6，HLE 25.8",
    "updated_at": "2026-10-06",
    "price": {
@@ -2436,7 +2434,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "DeepSWE 74.0，GPQA 91.6",
    "updated_at": "2026-09-18",
    "boards": {
@@ -2560,9 +2558,9 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "price": {
-    "in": 0.036,
-    "out": 0.5,
-    "blended": 0.152,
+    "in": 0.02,
+    "out": 0.2,
+    "blended": 0.065,
     "ctx": 1048576
    },
    "boards": {
@@ -2779,9 +2777,9 @@
    "brief": "TB2.1 官方 80.1，APEX-SWE 41.6",
    "updated_at": "2026-10-08",
    "price": {
-    "in": 0.3,
+    "in": 0.25,
     "out": 1.0,
-    "blended": 0.475,
+    "blended": 0.4375,
     "ctx": 1048576
    },
    "boards": {
@@ -2808,7 +2806,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "GPQA 91.0，DeepSWE 57.8",
    "updated_at": "2026-09-18",
    "tier": {
@@ -2844,19 +2842,13 @@
    "agent": 74,
    "brief": "TB2.1 官方 86.1，DeepSWE 65.6",
    "updated_at": "2026-09-18",
-   "price": {
-    "in": 0.075,
-    "out": 0.25,
-    "blended": 0.1187,
-    "ctx": 262144
-   },
    "power": 78
   },
   {
    "name": "Ultramarine 1 Flash",
    "vendor": "海外",
    "score": {
-    "reasoning": 72,
+    "reasoning": 71,
     "coding": 76,
     "chinese": 80,
     "multimodal": 75,
@@ -2987,6 +2979,26 @@
    "power": 78
   },
   {
+   "name": "InfiX-V1-preview",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 69,
+    "coding": 78,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 74,
+   "brief": "TB2.1 官方 85.4，DeepSWE 69.0",
+   "updated_at": "2026-11-20",
+   "power": 78
+  },
+  {
    "name": "Grok 4.6",
    "vendor": "海外",
    "score": {
@@ -3049,8 +3061,8 @@
    },
    "price": {
     "in": 0.007,
-    "out": 6.8,
-    "blended": 1.7052,
+    "out": 5.8,
+    "blended": 1.4553,
     "ctx": 1048576
    },
    "boards": {
@@ -3323,7 +3335,7 @@
     "creative": 80
    },
    "agent": 74,
-   "brief": "ProofBench 63.0，DeepSWE 67.9",
+   "brief": "ProofBench 63.0，Code Migration 40.9",
    "updated_at": "2026-09-18",
    "price": {
     "in": 0.14,
@@ -3567,7 +3579,7 @@
     "creative": 78
    },
    "agent": 18,
-   "brief": "TB2.1 官方 35.6，GPQA 75.7",
+   "brief": "TB2.1 官方 35.6，SciCode 38.8",
    "updated_at": "2026-09-18",
    "open": {
     "open": true,
@@ -3763,7 +3775,7 @@
     "creative": 78
    },
    "agent": 0,
-   "brief": "TB2.1 官方 11.2，GPQA 63.1",
+   "brief": "TB2.1 官方 11.2，SciCode 21.6",
    "updated_at": "2026-09-18",
    "power": 74
   },
@@ -4458,6 +4470,20 @@
       "why": "腾讯优图的全模态解析模型，把文档、图片、音视频里的内容统一抽成结构化数据，适合做批量录入"
      },
      {
+      "name": "Mistral Clipstral",
+      "vendor": "海外",
+      "why": "12/01 Mistral 12 亿参数多模态嵌入模型，Apache 2.0",
+      "auto": true,
+      "added_at": "2026-12-01"
+     },
+     {
+      "name": "Xiaomi-Lens-0",
+      "vendor": "国产",
+      "why": "12/01 小米开源 4B 多模态模型，单次输出文字作答+像素级区域分割",
+      "auto": true,
+      "added_at": "2026-12-01"
+     },
+     {
       "name": "OCRia-nano-1",
       "vendor": "国产",
       "why": "榜单垂直区新收录，厂商未公布通用基准",
@@ -4477,20 +4503,6 @@
       "why": "榜单垂直区新收录，厂商未公布通用基准",
       "auto": true,
       "added_at": "2026-11-25"
-     },
-     {
-      "name": "nemotron-3.5-super-vl-120b-a12b",
-      "vendor": "未知",
-      "why": "视觉语言模型",
-      "auto": true,
-      "added_at": "2026-11-24"
-     },
-     {
-      "name": "ZDTaichu5.0-9B",
-      "vendor": "国产",
-      "why": "9/15 紫东太初开源，9B 通用多模态，面向物理世界，同步开放空间多模态数据生产管线，端侧 9B 通用多模态，按 kind 规则",
-      "auto": true,
-      "added_at": "2026-11-24"
      }
     ]
    }
