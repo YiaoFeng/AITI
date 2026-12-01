@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 start_all.py 自动写入，不要手改 */
-window.QUIZ_API = 'https://homes-poem-delivers-directories.trycloudflare.com';
+window.QUIZ_API = 'https://agree-naturally-perspective-healthy.trycloudflare.com';
