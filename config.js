@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 start_all.py 自动写入，不要手改 */
-window.QUIZ_API = 'https://politics-instructions-rarely-guy.trycloudflare.com';
+window.QUIZ_API = 'https://earn-from-towers-bbs.trycloudflare.com';
