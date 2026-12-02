@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 start_all.py 自动写入，不要手改 */
-window.QUIZ_API = 'https://messages-jimmy-acute-advisors.trycloudflare.com';
+window.QUIZ_API = 'https://peripherals-researcher-runtime-pat.trycloudflare.com';
