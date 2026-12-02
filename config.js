@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 start_all.py 自动写入，不要手改 */
-window.QUIZ_API = 'https://forth-hear-stations-publicity.trycloudflare.com';
+window.QUIZ_API = 'https://playing-judge-week-basin.trycloudflare.com';
