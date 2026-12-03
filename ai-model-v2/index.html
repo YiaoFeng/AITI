@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI 大模型选型测试 V2 · 找到最适合你的那一款</title>
 <meta name="description" content="29 道题，从主流大模型里算出最匹配你需求的那一款：附能力雷达图、档位建议、月成本测算。">
 <link rel="icon" href="data:,">
@@ -346,6 +346,24 @@
         border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px;margin-right:7px}
   @keyframes sp{to{transform:rotate(360deg)}}
   .err{color:#B4372A}
+
+  /* ---------- 优化增强：无障碍焦点、结果快捷导航、库外模型标签 ---------- */
+  html{scroll-behavior:smooth}
+  button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .use-other-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .tag.other{background:#EDE8DB;color:#5C574C;padding:4px 10px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px}
+  .tag.other b{cursor:pointer;font-size:14px;line-height:1;opacity:.65;padding:0 2px}
+  .tag.other b:hover{opacity:1}
+  .rnav{position:sticky;top:0;z-index:10;background:rgba(245,243,236,.92);backdrop-filter:blur(8px);
+        -webkit-backdrop-filter:blur(8px);padding:10px 0;margin:0 -6px 14px;border-bottom:1px solid var(--line);
+        display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+  .rnav::-webkit-scrollbar{display:none}
+  .rnav a{flex:0 0 auto;text-decoration:none;font-size:12.5px;font-weight:700;color:#5C574C;
+          background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 12px;transition:.15s}
+  .rnav a:hover,.rnav a:active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .r-actions{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+  /* 吸顶导航高约 54px：锚点落位时给它让出高度，标题才不会被盖住 */
+  [id^="r-"]{scroll-margin-top:72px}
 </style>
 </head>
 <body>
@@ -391,8 +409,9 @@
       <div class="use-panel" id="use-panel">
         <input class="srch" id="use-q" placeholder="搜名字，比如 Qwen / GPT / 混元" autocomplete="off">
         <div class="use-list" id="use-list"></div>
-        <div class="use-none">列表里没有？直接写下来，我们按需求量补进榜单：
-          <input class="srch" id="use-other" placeholder="比如：豆包 / 文心一言" autocomplete="off">
+        <div class="use-none">列表里没有？直接写下来（最多 2 个），报告里会单独说明：
+          <input class="srch" id="use-other" placeholder="比如：豆包 / 文心一言（回车添加）" autocomplete="off">
+          <div class="use-other-tags" id="use-other-tags"></div>
         </div>
       </div>
     </div>
@@ -482,6 +501,7 @@ const CONFIG = {
   apiBase: IS_LOCAL ? 'http://127.0.0.1:8932' : API_PROD
 };
 
+
 const DIM_CN = {
   reasoning:"推理能力", coding:"编程开发", chinese:"中文能力", multimodal:"多模态",
   longtext:"长文本", cost:"成本控制", speed:"响应速度", privacy:"数据安全",
@@ -543,9 +563,13 @@ async function boot(){
   S.models = m.models || [];
   S.modelMeta = Object.assign({ generated_at:m.generated_at, derived:m._derived }, m.meta || {});
   S.specialized = m.specialized || null;
-  // 各方向头名（gen_models.py 生成）。「方向最强」块读它，不在这里另算——
-  // 十维的口径只留生成器一处，前端再算一遍迟早两边打架。
   S.leaders = m.leaders || null;
+  // 预计算各维度升序分值数组，加速分位查询与稳定性扰动模拟
+  S.sortedScores = {};
+  DIM_LINE = null; DIM_HI = null;
+  Object.keys(DIM_CN).forEach(k=>{
+    S.sortedScores[k] = S.models.map(x=>x.score[k]).filter(v=>typeof v==='number').sort((a,b)=>a-b);
+  });
 }
 
 /* ══════════ 首页 · 你现在用哪款 ══════════
@@ -577,8 +601,19 @@ function useFamily(name){
    Qwen3.8-Max-0902——没人会照着我们库里的写法打名字。 */
 function useNorm(s){ return String(s || '').toLowerCase().replace(/[\s\-_.]/g,''); }
 /* 中文俗称 → 库里写法，否则读者搜「通义」「智谱」一条都搜不出来 */
-const USE_ALIAS = { 'chatgpt':'gpt','克劳德':'claude','通义':'qwen','千问':'qwen',
-  '智谱':'glm','谷歌':'gemini','深度求索':'deepseek','月之暗面':'kimi' };
+const USE_ALIAS = [
+  ['chatgpt','gpt'], ['openai','gpt'], ['克劳德','claude'], ['anthropic','claude'],
+  ['通义','qwen'], ['千问','qwen'], ['阿里','qwen'], ['智谱','glm'], ['清言','glm'],
+  ['谷歌','gemini'], ['google','gemini'], ['深度求索','deepseek'], ['月之暗面','kimi'],
+  ['腾讯','混元'], ['hunyuan','混元'], ['mimo','小米'], ['马斯克','grok'], ['xai','grok']
+];
+function resolveAlias(normQ){
+  if(!normQ) return '';
+  for(const [k, v] of USE_ALIAS){
+    if(normQ.includes(k)) return v;
+  }
+  return normQ;
+}
 
 const ROLE_CN = ['主力','备用'];
 /* 两个槽各占一行，槽位下标就是角色——不另存一份 role 字段，
@@ -632,7 +667,7 @@ function renderUseChips(){
 }
 function renderUseList(){
   const raw = ($('#use-q').value || '').trim();
-  const q = USE_ALIAS[useNorm(raw)] || useNorm(raw);
+  const q = resolveAlias(useNorm(raw));
   const box = $('#use-list');
   /* 排序必须按族排、族内再按实力分——如果全局按实力分排，同一族的款会散落在
      列表各处，族标题就会重复出现几十次，看着像坏了。 */
@@ -712,13 +747,29 @@ function initUse(){
   $('#use-q').oninput = renderUseList;
   /* 库里没有的款：只收名字，报告里明说「比不了」，同时当作需求信号上报。
      绝不拿别的模型的分数冒充——那是砸这产品唯一的卖点。 */
-  $('#use-other').onchange = e=>{
-    const v = e.target.value.trim().slice(0,20);
-    if(!v) return;
-    if(!S.selfOther.includes(v) && S.selfOther.length < SELF_MAX) S.selfOther.push(v);
-    e.target.value = '';
-    toast(`记下了：${v}。它还没有公开实测分，报告里会单独说一句`);
+  const renderOtherTags = ()=>{
+    const box = $('#use-other-tags');
+    if(!box) return;
+    box.innerHTML = S.selfOther.map((name, idx)=>
+      `<span class="tag other">${esc(name)}<b data-oi="${idx}" title="移除">×</b></span>`
+    ).join('');
+    box.querySelectorAll('b').forEach(b=>{
+      b.onclick = ()=>{ S.selfOther.splice(+b.dataset.oi, 1); renderOtherTags(); };
+    });
   };
+  const addOther = ()=>{
+    const inp = $('#use-other');
+    const v = inp.value.trim().slice(0,20);
+    if(!v) return;
+    if(S.selfOther.includes(v)){ inp.value=''; toast('已经记过这款了'); return; }
+    if(S.selfOther.length >= SELF_MAX){ toast(`库外模型最多记 ${SELF_MAX} 款，先删掉一个再加`); return; }
+    S.selfOther.push(v);
+    inp.value = '';
+    renderOtherTags();
+    toast(`记下了：${v}。报告里会单独说明`);
+  };
+  $('#use-other').onchange = addOther;
+  $('#use-other').onkeydown = e=>{ if(e.key==='Enter'){ e.preventDefault(); addOther(); } };
 }
 
 /* 答案统一成数组：单选是长度 1 的数组，多选是选中项下标的数组。
@@ -795,7 +846,8 @@ function vendorOnly(){
    写死「隐私 ≥ 84」会一口气筛掉九成模型；写分位则永远保持同等严格度，
    模型库整体分数漂移也不会让底线时松时紧。 */
 function pctLine(k, pct){
-  const vals = S.models.map(m=>m.score[k]).filter(v=>typeof v==='number').sort((a,b)=>a-b);
+  const vals = (S.sortedScores && S.sortedScores[k])
+    || S.models.map(m=>m.score[k]).filter(v=>typeof v==='number').sort((a,b)=>a-b);
   if(!vals.length) return 0;
   return vals[Math.min(vals.length-1, Math.floor((vals.length-1)*pct))];
 }
@@ -897,7 +949,7 @@ function inPool(m, f, vendor){
   return meetsFloors(m, f) && (!vendor || m.vendor === vendor);
 }
 function resolveFloors(){
-  const fl = floors();
+  const fl = Object.assign({}, floors());
   const vendor = vendorOnly();
   let pool = S.models.filter(m=>inPool(m, fl, vendor));
   const relaxed = [];
@@ -1402,7 +1454,7 @@ function cmpBlockHTML(top, w, need){
     const anchor = Math.abs(g.cos) < .35 ? 'middle' : (g.cos > 0 ? 'start' : 'end');
     labels += `<text x="${(g.cos*R_LABEL).toFixed(1)}" y="${(g.sin*R_LABEL+4).toFixed(1)}"
       text-anchor="${anchor}" class="rd-lb"
-      style="fill:${hi === 'rec' ? CMP_REC : (hi === 'self' ? '#57534B' : GRAY)};
+      style="fill:${hi === 'rec' ? CMP_REC : (hi === 'self' ? '#57534B' : '#8A8378')};
              font-weight:${hi ? 800 : 600}">${esc(g.cn)}</text>`;
   });
   models.forEach(m=>{
@@ -2270,6 +2322,16 @@ function finish(){
   if (spgs.length) h += `<div class="pickhint">你选的「${spgs.map(g=>esc(g.label)).join('」「')}」通用模型做不好，
     往下翻，单独给你列了这几款</div>`;
 
+  /* 结果页快捷锚点栏：长报告一键直达各模块 */
+  const navItems = [['#r-top-card','首选','首选方案']];
+  if(S.self.length) navItems.push(['#r-self','主力','主力对比']);
+  navItems.push(['#r-need','需求','需求画像']);
+  navItems.push(['#r-routes','路线','路线与组合']);
+  navItems.push(['#r-check','体检','十维体检']);
+  navItems.push(['#r-cost','账单','月账单与分工']);
+  h = `<nav class="rnav" aria-label="报告章节导航">${navItems.map(([href,lbl,full])=>`<a href="${href}" title="${full}">${lbl}</a>`).join('')}</nav>` + h;
+  h = h.replace('<div class="card champ">', '<div class="card champ" id="r-top-card">');
+
   /* 读者勾了自己在用的款，就在冠军卡下面直接回答「换不换」。
      一个都没勾就整块不渲染——空壳比没有更糟。 */
   h += selfBlockHTML(top, w, need);
@@ -2291,7 +2353,7 @@ function finish(){
   S.secN = 0;
 
   /* 需求画像 */
-  h += `<div class="card"><div class="sec-t"><span class="n">${++S.secN}</span>你的需求优先级</div>
+  h += `<div class="card" id="r-need"><div class="sec-t"><span class="n">${++S.secN}</span>你的需求优先级</div>
     <div class="muted" style="margin-bottom:14px">越靠上，说明你越在意</div><div class="bars">`;
   need.slice(0, 10).forEach(([k,v])=>{
     h += `<div class="bar"><div class="lb"><b>${DIM_CN[k]||k}</b><span>${Math.round(v/maxNeed*100)}%</span></div>
@@ -2303,7 +2365,7 @@ function finish(){
   /* 同一个答案，三种取舍；每一款都单独算过，不是从同一份排名里截前三。
      2026-10-31 替换原「备选方案」+「三个档位」：那两块本质是同一份排名的不同切片，
      读者翻完看到的还是同一梯队。 */
-  h += routeBlock(top, w, need, all);
+  h += `<div id="r-routes"></div>` + routeBlock(top, w, need, all);
 
   /* 只把某一维拉满时的答案：专精款靠这里露脸。 */
   h += swapBlock(top, need, all);
@@ -2316,7 +2378,7 @@ function finish(){
 
   /* 十维体检：强项之外，把短板和「不适合谁」也写出来。
      付费报告只夸不贬，读者反而不会信。 */
-  h += checkBlock(top);
+  h += `<div id="r-check"></div>` + checkBlock(top);
 
   /* 公开榜单上的位置：和公众号每天发的榜单一套数据。 */
   h += coordsBlock(top);
@@ -2335,7 +2397,7 @@ function finish(){
   }
 
   /* 真实账单：有公开标价就按月折算，没有就退回旧的成本分区间。 */
-  h += priceBlock(top, w);
+  h += `<div id="r-cost"></div>` + priceBlock(top, w);
 
   /* 分工：把报告从「选哪款」落到「这周怎么用」。 */
   h += planBlock(top);
@@ -2355,13 +2417,17 @@ function finish(){
     </div>`;
   }
 
-  h += `<button class="btn" id="save-card">保存报告图片</button>
+  h += `<div class="r-actions">
+      <button class="btn" id="save-card">保存报告图片</button>
+      <button class="btn ghost small" id="restart-quiz">重新测试 / 调整需求</button>
+    </div>
     <div class="muted" style="text-align:center;margin-top:10px">保存后可以随时翻出来对比</div>`;
 
   $('#r-body').innerHTML = h;
   show('s-result');
 
   $('#save-card').onclick = ()=> saveCard(top, all, w, need);
+  $('#restart-quiz').onclick = ()=>{ S.idx = 0; show('s-home'); };
   report(top, w);
 }
 
@@ -2397,6 +2463,9 @@ function specialBlock(){
 /* 首页那句「数据更新于」：以早上 8:00 为分界——还没到今天 8 点，就还算昨天的数据。
    纯本地计算，不发请求、不查接口，零成本。 */
 function dataDate(){
+  const g = (S.modelMeta && S.modelMeta.generated_at) || '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(g);
+  if(m) return `${+m[1]}年${+m[2]}月${+m[3]}日`;
   const now = new Date();
   const d = new Date(now.getTime());
   if(now.getHours() < 8) d.setDate(d.getDate() - 1);
