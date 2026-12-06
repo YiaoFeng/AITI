@@ -1,10 +1,10 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261205",
+  "usage_as_of": "20261206",
   "boards_as_of": "20261206"
  },
  "dims": [
@@ -68,10 +68,10 @@
    },
    "hot": {
     "rank": 1,
-    "score": 91.03,
-    "as_of": "20261205",
-    "change": 61.3,
-    "days": 80
+    "score": 91.5,
+    "as_of": "20261206",
+    "change": 62.1,
+    "days": 81
    },
    "open": {
     "open": true,
@@ -122,10 +122,10 @@
    },
    "hot": {
     "rank": 4,
-    "score": 20.46,
-    "as_of": "20261205",
-    "change": 273.4,
-    "days": 72
+    "score": 16.51,
+    "as_of": "20261206",
+    "change": 201.3,
+    "days": 73
    },
    "power": 88
   },
@@ -253,10 +253,10 @@
    },
    "hot": {
     "rank": 13,
-    "score": 3.23,
-    "as_of": "20261205",
-    "change": 119.7,
-    "days": 9
+    "score": 3.24,
+    "as_of": "20261206",
+    "change": 120.4,
+    "days": 10
    },
    "power": 88
   },
@@ -425,11 +425,11 @@
     "调用量": 18
    },
    "hot": {
-    "rank": 18,
-    "score": 2.13,
-    "as_of": "20261205",
-    "change": -19.0,
-    "days": 9
+    "rank": 23,
+    "score": 1.17,
+    "as_of": "20261206",
+    "change": -55.5,
+    "days": 10
    },
    "power": 86
   },
@@ -475,10 +475,10 @@
    },
    "hot": {
     "rank": 14,
-    "score": 3.14,
-    "as_of": "20261205",
-    "change": 75.4,
-    "days": 24
+    "score": 2.97,
+    "as_of": "20261206",
+    "change": 65.9,
+    "days": 25
    },
    "power": 86
   },
@@ -523,11 +523,11 @@
     "调用量": 23
    },
    "hot": {
-    "rank": 23,
-    "score": 1.36,
-    "as_of": "20261205",
-    "change": -66.6,
-    "days": 15
+    "rank": 22,
+    "score": 1.21,
+    "as_of": "20261206",
+    "change": -70.3,
+    "days": 16
    },
    "power": 86
   },
@@ -574,10 +574,10 @@
    },
    "hot": {
     "rank": 10,
-    "score": 5.94,
-    "as_of": "20261205",
-    "change": 1.0,
-    "days": 60
+    "score": 3.83,
+    "as_of": "20261206",
+    "change": -34.9,
+    "days": 61
    },
    "power": 85
   },
@@ -776,11 +776,11 @@
     "调用量": 3
    },
    "hot": {
-    "rank": 3,
-    "score": 29.34,
-    "as_of": "20261205",
-    "change": -30.8,
-    "days": 72
+    "rank": 2,
+    "score": 33.0,
+    "as_of": "20261206",
+    "change": -22.1,
+    "days": 73
    },
    "open": {
     "open": true,
@@ -866,11 +866,11 @@
     "调用量": 2
    },
    "hot": {
-    "rank": 2,
-    "score": 30.8,
-    "as_of": "20261205",
-    "change": 367.4,
-    "days": 72
+    "rank": 3,
+    "score": 25.74,
+    "as_of": "20261206",
+    "change": 290.6,
+    "days": 73
    },
    "power": 84
   },
@@ -917,10 +917,10 @@
    },
    "hot": {
     "rank": 8,
-    "score": 9.39,
-    "as_of": "20261205",
-    "change": 303.0,
-    "days": 60
+    "score": 8.03,
+    "as_of": "20261206",
+    "change": 244.6,
+    "days": 61
    },
    "power": 84
   },
@@ -1076,13 +1076,6 @@
     "中文写作": 19,
     "调用量": 20
    },
-   "hot": {
-    "rank": 20,
-    "score": 1.79,
-    "as_of": "20261205",
-    "change": -59.4,
-    "days": 80
-   },
    "power": 83
   },
   {
@@ -1120,10 +1113,10 @@
    },
    "hot": {
     "rank": 24,
-    "score": 1.12,
-    "as_of": "20261205",
-    "change": -59.3,
-    "days": 80
+    "score": 1.13,
+    "as_of": "20261206",
+    "change": -58.9,
+    "days": 81
    },
    "power": 83
   },
@@ -1271,10 +1264,10 @@
    },
    "hot": {
     "rank": 15,
-    "score": 2.56,
-    "as_of": "20261205",
-    "change": -24.9,
-    "days": 72
+    "score": 2.84,
+    "as_of": "20261206",
+    "change": -16.7,
+    "days": 73
    },
    "open": {
     "open": true,
@@ -1432,11 +1425,11 @@
     "调用量": 6
    },
    "hot": {
-    "rank": 6,
-    "score": 13.75,
-    "as_of": "20261205",
-    "change": 114.5,
-    "days": 51
+    "rank": 7,
+    "score": 10.17,
+    "as_of": "20261206",
+    "change": 58.7,
+    "days": 52
    },
    "power": 82
   },
@@ -1482,11 +1475,11 @@
     "调用量": 21
    },
    "hot": {
-    "rank": 21,
-    "score": 1.6,
-    "as_of": "20261205",
-    "change": -64.9,
-    "days": 37
+    "rank": 19,
+    "score": 1.61,
+    "as_of": "20261206",
+    "change": -64.7,
+    "days": 38
    },
    "power": 82
   },
@@ -1571,10 +1564,10 @@
    },
    "hot": {
     "rank": 16,
-    "score": 2.5,
-    "as_of": "20261205",
-    "change": -51.5,
-    "days": 80
+    "score": 2.84,
+    "as_of": "20261206",
+    "change": -44.9,
+    "days": 81
    },
    "open": {
     "open": true,
@@ -1830,10 +1823,10 @@
    },
    "hot": {
     "rank": 12,
-    "score": 3.38,
-    "as_of": "20261205",
-    "change": -94.2,
-    "days": 80
+    "score": 3.44,
+    "as_of": "20261206",
+    "change": -94.1,
+    "days": 81
    },
    "power": 80
   },
@@ -1995,10 +1988,10 @@
    },
    "hot": {
     "rank": 17,
-    "score": 2.15,
-    "as_of": "20261205",
-    "change": 877.3,
-    "days": 63
+    "score": 1.95,
+    "as_of": "20261206",
+    "change": 786.4,
+    "days": 64
    },
    "power": 80
   },
@@ -2094,11 +2087,11 @@
     "调用量": 19
    },
    "hot": {
-    "rank": 19,
-    "score": 1.79,
-    "as_of": "20261205",
-    "change": -84.4,
-    "days": 45
+    "rank": 18,
+    "score": 1.73,
+    "as_of": "20261206",
+    "change": -84.9,
+    "days": 46
    },
    "power": 80
   },
