@@ -1,11 +1,11 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-09",
+ "generated_at": "2026-12-11",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
   "usage_as_of": "20261209",
-  "boards_as_of": "20261210"
+  "boards_as_of": "20261212"
  },
  "dims": [
   "reasoning",
@@ -23,7 +23,7 @@
   "privacy": "由 本土化 70% + API稳定性 30% 推算（榜单无独立隐私维度）",
   "creative": "由 中文能力 45% + 实际调用 30% + 趋势热度 25% 推算（榜单无独立创意维度）"
  },
- "count": 137,
+ "count": 138,
  "models": [
   {
    "name": "DeepSeek V4.1 Flash",
@@ -59,8 +59,7 @@
    "boards": {
     "综合": 16,
     "纯能力": 21,
-    "编程": 30,
-    "Agent": 16,
+    "Agent": 15,
     "文档": 19,
     "中文写作": 20,
     "开源": 1,
@@ -111,7 +110,7 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 3,
+    "综合": 2,
     "纯能力": 2,
     "编程": 3,
     "Agent": 2,
@@ -144,8 +143,8 @@
     "ecosystem": 80,
     "creative": 88
    },
-   "agent": 92,
-   "brief": "lb_code 91.0 前三，HLE-Diamond 69.1",
+   "agent": 93,
+   "brief": "lb_code 91.0 前三，LMArena Agent 21.0 前三",
    "updated_at": "2026-10-29",
    "tier": {
     "key": "google",
@@ -164,7 +163,7 @@
     "综合": 4,
     "纯能力": 4,
     "编程": 6,
-    "Agent": 4,
+    "Agent": 3,
     "科学": 3,
     "中文写作": 2
    },
@@ -186,7 +185,7 @@
     "creative": 88
    },
    "agent": 89,
-   "brief": "LMArena Code 1700.3 前三，HLE-Diamond 58.8",
+   "brief": "LMArena Code 1700.5，HLE-Diamond 58.8",
    "updated_at": "2026-11-20",
    "tier": {
     "key": "google",
@@ -203,7 +202,7 @@
    },
    "boards": {
     "综合": 5,
-    "纯能力": 9,
+    "纯能力": 8,
     "编程": 10,
     "Agent": 8,
     "科学": 8,
@@ -227,7 +226,7 @@
     "creative": 88
    },
    "agent": 93,
-   "brief": "HLE-Diamond 71.3 前三，LMArena Agent 21.4 前三",
+   "brief": "HLE-Diamond 71.3 前三，LMArena Agent 20.9",
    "updated_at": "2026-11-20",
    "tier": {
     "key": "google",
@@ -243,13 +242,13 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 2,
+    "综合": 3,
     "纯能力": 3,
     "编程": 2,
-    "Agent": 3,
+    "Agent": 4,
     "科学": 2,
     "中文写作": 1,
-    "调用量": 14
+    "调用量": 12
    },
    "hot": {
     "rank": 12,
@@ -295,7 +294,7 @@
     "综合": 11,
     "纯能力": 7,
     "编程": 11,
-    "Agent": 6,
+    "Agent": 7,
     "科学": 7,
     "中文写作": 9
    },
@@ -334,9 +333,9 @@
    },
    "boards": {
     "综合": 10,
-    "纯能力": 8,
+    "纯能力": 6,
     "编程": 12,
-    "Agent": 7,
+    "Agent": 6,
     "科学": 10,
     "文档": 5,
     "中文写作": 12
@@ -375,10 +374,10 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 9,
+    "综合": 8,
     "纯能力": 10,
     "编程": 9,
-    "Agent": 11,
+    "Agent": 12,
     "科学": 11,
     "中文写作": 4
    },
@@ -388,7 +387,7 @@
    "name": "GPT-6.2 Sol",
    "vendor": "海外",
    "score": {
-    "reasoning": 89,
+    "reasoning": 88,
     "coding": 91,
     "chinese": 93,
     "multimodal": 92,
@@ -399,8 +398,8 @@
     "ecosystem": 80,
     "creative": 86
    },
-   "agent": 85,
-   "brief": "LMArena Code 1752.9 全场第一，GPQA 96.0 前三",
+   "agent": 82,
+   "brief": "LMArena Code 1752.6 全场第一，GPQA 96.0 前三",
    "updated_at": "2026-11-18",
    "tier": {
     "key": "openai",
@@ -417,9 +416,9 @@
    },
    "boards": {
     "综合": 7,
-    "纯能力": 6,
+    "纯能力": 9,
     "编程": 5,
-    "Agent": 14,
+    "Agent": 19,
     "科学": 5,
     "中文写作": 7,
     "调用量": 16
@@ -471,7 +470,7 @@
     "Agent": 1,
     "科学": 4,
     "中文写作": 24,
-    "调用量": 12
+    "调用量": 13
    },
    "hot": {
     "rank": 13,
@@ -517,10 +516,10 @@
     "综合": 6,
     "纯能力": 5,
     "编程": 4,
-    "Agent": 12,
+    "Agent": 11,
     "科学": 1,
     "中文写作": 5,
-    "调用量": 17
+    "调用量": 24
    },
    "hot": {
     "rank": 24,
@@ -563,14 +562,14 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 12,
+    "综合": 13,
     "纯能力": 12,
     "编程": 15,
     "Agent": 9,
     "科学": 9,
     "文档": 18,
     "中文写作": 11,
-    "调用量": 21
+    "调用量": 22
    },
    "hot": {
     "rank": 22,
@@ -606,10 +605,10 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 13,
+    "综合": 14,
     "纯能力": 14,
     "编程": 13,
-    "Agent": 15,
+    "Agent": 14,
     "科学": 16,
     "文档": 10,
     "中文写作": 13
@@ -631,8 +630,8 @@
     "ecosystem": 80,
     "creative": 82
    },
-   "agent": 86,
-   "brief": "LMArena Code 1690.1，TB Science (AA) 57.6",
+   "agent": 87,
+   "brief": "lb_code 89.2，TB Science (AA) 57.6",
    "updated_at": "2026-10-27",
    "tier": {
     "key": "openai",
@@ -648,13 +647,14 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 14,
+    "综合": 12,
     "纯能力": 13,
     "编程": 7,
     "Agent": 10,
     "科学": 15,
     "文档": 22,
-    "中文写作": 22
+    "中文写作": 22,
+    "调用量": 20
    },
    "hot": {
     "rank": 20,
@@ -679,7 +679,7 @@
     "creative": 86
    },
    "agent": 81,
-   "brief": "DeepSWE 74.9，LMArena Agent 6.8",
+   "brief": "DeepSWE 74.9，LMArena Agent 6.0",
    "updated_at": "2026-11-20",
    "tier": {
     "key": "tencent",
@@ -695,8 +695,8 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 27,
-    "纯能力": 25,
+    "综合": 29,
+    "纯能力": 26,
     "编程": 17,
     "Agent": 20,
     "中文写作": 6
@@ -737,8 +737,8 @@
    "boards": {
     "综合": 17,
     "纯能力": 15,
-    "编程": 22,
-    "Agent": 19,
+    "编程": 23,
+    "Agent": 18,
     "科学": 13,
     "文档": 23,
     "中文写作": 14
@@ -827,7 +827,7 @@
    "boards": {
     "综合": 18,
     "纯能力": 19,
-    "编程": 23,
+    "编程": 24,
     "Agent": 17,
     "科学": 21,
     "文档": 9,
@@ -851,7 +851,7 @@
     "creative": 86
    },
    "agent": 76,
-   "brief": "FrontierMath T4 56.1，FrontierCode 2.0 25.2",
+   "brief": "FrontierMath T4 56.1，IOI 55.6",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "openai",
@@ -913,14 +913,14 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 8,
+    "综合": 9,
     "纯能力": 11,
     "编程": 8,
     "Agent": 5,
     "科学": 12,
     "文档": 20,
     "中文写作": 29,
-    "调用量": 8
+    "调用量": 7
    },
    "hot": {
     "rank": 7,
@@ -956,9 +956,9 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 26,
+    "综合": 25,
     "纯能力": 23,
-    "编程": 25,
+    "编程": 26,
     "科学": 22,
     "中文写作": 16
    },
@@ -979,8 +979,8 @@
     "ecosystem": 80,
     "creative": 85
    },
-   "agent": 86,
-   "brief": "Vibe Code 76.4，TB Science (AA) 43.3",
+   "agent": 85,
+   "brief": "LMArena Code 1732.3 前三，TB Science (AA) 43.3",
    "updated_at": "2026-11-20",
    "price": {
     "in": 0.8,
@@ -1072,7 +1072,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 29,
+    "综合": 28,
     "文档": 28,
     "中文写作": 26
    },
@@ -1110,7 +1110,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 28,
+    "综合": 27,
     "纯能力": 27,
     "Agent": 27,
     "文档": 30,
@@ -1145,7 +1145,7 @@
    "boards": {
     "综合": 21,
     "纯能力": 24,
-    "编程": 27,
+    "编程": 28,
     "科学": 27,
     "文档": 14,
     "中文写作": 17,
@@ -1192,8 +1192,8 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 25,
-    "纯能力": 26,
+    "综合": 26,
+    "纯能力": 25,
     "编程": 18,
     "科学": 25,
     "文档": 15,
@@ -1205,7 +1205,7 @@
    "name": "Muse Spark 1.1",
    "vendor": "海外",
    "score": {
-    "reasoning": 72,
+    "reasoning": 73,
     "coding": 80,
     "chinese": 80,
     "multimodal": 87,
@@ -1300,7 +1300,7 @@
    },
    "boards": {
     "开源": 5,
-    "调用量": 11
+    "调用量": 14
    },
    "hot": {
     "rank": 14,
@@ -1367,7 +1367,7 @@
     "creative": 87
    },
    "agent": 71,
-   "brief": "GPQA 91.7，SciCode 50.6",
+   "brief": "GPQA 91.7，LMArena Agent -6.4",
    "updated_at": "2026-09-07",
    "tier": {
     "key": "qwen",
@@ -1491,7 +1491,7 @@
     "科学": 29,
     "文档": 21,
     "中文写作": 30,
-    "调用量": 7
+    "调用量": 6
    },
    "hot": {
     "rank": 6,
@@ -1536,12 +1536,12 @@
    "boards": {
     "综合": 23,
     "纯能力": 20,
-    "编程": 28,
+    "编程": 29,
     "Agent": 21,
     "科学": 19,
     "文档": 4,
     "中文写作": 23,
-    "调用量": 19
+    "调用量": 15
    },
    "hot": {
     "rank": 15,
@@ -1567,7 +1567,7 @@
     "ecosystem": 80,
     "creative": 73
    },
-   "agent": 82,
+   "agent": 83,
    "brief": "ProofBench 99.0，ProgramBench 3.0",
    "updated_at": "2026-09-01",
    "tier": {
@@ -1587,7 +1587,7 @@
     "综合": 19,
     "纯能力": 17,
     "编程": 20,
-    "Agent": 18,
+    "Agent": 16,
     "科学": 14,
     "中文写作": 28
    },
@@ -1629,7 +1629,7 @@
     "科学": 26,
     "文档": 1,
     "开源": 2,
-    "调用量": 5
+    "调用量": 9
    },
    "hot": {
     "rank": 9,
@@ -1858,7 +1858,7 @@
    "name": "GPT-5.6 Luna",
    "vendor": "海外",
    "score": {
-    "reasoning": 73,
+    "reasoning": 74,
     "coding": 81,
     "chinese": 80,
     "multimodal": 71,
@@ -1869,8 +1869,8 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 72,
-   "brief": "IOI 61.8，FrontierMath T4 61.0",
+   "agent": 74,
+   "brief": "Legal Research 36.5，IOI 61.8",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "openai",
@@ -1887,7 +1887,7 @@
    },
    "boards": {
     "文档": 8,
-    "调用量": 13
+    "调用量": 11
    },
    "hot": {
     "rank": 11,
@@ -2000,8 +2000,8 @@
     "ecosystem": 80,
     "creative": 82
    },
-   "agent": 77,
-   "brief": "LMArena Code 1639.7，HLE-Diamond 23.2",
+   "agent": 78,
+   "brief": "LMArena Code 1640.2，MysteryMechanism 25.2",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "xai",
@@ -2017,7 +2017,8 @@
     "ctx": 500000
    },
    "boards": {
-    "Agent": 29
+    "Agent": 28,
+    "调用量": 19
    },
    "hot": {
     "rank": 19,
@@ -2088,7 +2089,7 @@
    },
    "boards": {
     "科学": 28,
-    "调用量": 20
+    "调用量": 18
    },
    "hot": {
     "rank": 18,
@@ -2144,7 +2145,7 @@
     "creative": 78
    },
    "agent": 73,
-   "brief": "Legal Research 28.9，HLE-Diamond 12.8",
+   "brief": "Legal Research 28.9，MysteryMechanism 22.1",
    "updated_at": "2026-10-28",
    "price": {
     "in": 0.3,
@@ -2170,7 +2171,7 @@
     "creative": 78
    },
    "agent": 76,
-   "brief": "LMArena Code 1639.6，HLE-Diamond 28.7",
+   "brief": "LMArena Code 1639.5，HLE-Diamond 28.7",
    "updated_at": "2026-09-18",
    "price": {
     "in": 0.15,
@@ -2219,8 +2220,8 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 78,
-   "brief": "LMArena Code 1688.3，TB Science (AA) 24.8",
+   "agent": 76,
+   "brief": "LMArena Code 1690.5，HLE-Diamond 36.9",
    "updated_at": "2026-11-20",
    "tier": {
     "key": "zhipu",
@@ -2236,10 +2237,34 @@
     "ctx": 1048576
    },
    "boards": {
-    "纯能力": 28,
-    "编程": 29,
-    "Agent": 26,
+    "编程": 30,
     "科学": 23
+   },
+   "power": 80
+  },
+  {
+   "name": "Muse Ember 1.1",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 78,
+    "coding": 83,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 78,
+   "brief": "LMArena Code 1645.5，TB Science (AA) 27.1",
+   "updated_at": "2026-11-20",
+   "boards": {
+    "纯能力": 28,
+    "编程": 22,
+    "Agent": 26,
+    "科学": 30
    },
    "power": 80
   },
@@ -2320,7 +2345,7 @@
     "ecosystem": 84,
     "creative": 82
    },
-   "agent": 70,
+   "agent": 71,
    "brief": "lb_code 69.3，lb_reason 80.0",
    "updated_at": "2026-08-24",
    "tier": {
@@ -2361,7 +2386,7 @@
     "ecosystem": 80,
     "creative": 73
    },
-   "agent": 77,
+   "agent": 76,
    "brief": "ProofBench 77.0，Code Migration 44.4",
    "updated_at": "2026-09-18",
    "tier": {
@@ -2516,7 +2541,6 @@
     "ctx": 1048576
    },
    "boards": {
-    "科学": 30,
     "文档": 3,
     "开源": 3
    },
@@ -2646,7 +2670,7 @@
    "brief": "DeepSWE 74.0，GPQA 91.6",
    "updated_at": "2026-09-18",
    "boards": {
-    "编程": 24
+    "编程": 25
    },
    "power": 79
   },
@@ -2695,8 +2719,8 @@
     "ctx": 1048576
    },
    "boards": {
-    "编程": 26,
-    "调用量": 26
+    "编程": 27,
+    "调用量": 27
    },
    "hot": {
     "rank": 27,
@@ -2785,7 +2809,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "Agent": 28,
+    "Agent": 29,
     "开源": 9
    },
    "open": {
@@ -3082,8 +3106,8 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 76,
-   "brief": "LMArena Agent -0.3，Vibe Code 64.0",
+   "agent": 75,
+   "brief": "Vibe Code 64.0，LMArena Agent -0.8",
    "updated_at": "2026-11-20",
    "price": {
     "in": 0.1,
@@ -3553,7 +3577,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 58,
+   "agent": 57,
    "brief": "lb_reason 78.3，lb_code 48.7",
    "updated_at": "2026-09-18",
    "price": {
@@ -3688,8 +3712,8 @@
     "ecosystem": 79,
     "creative": 72
    },
-   "agent": 68,
-   "brief": "GPQA 90.9，LMArena Agent -9.5",
+   "agent": 69,
+   "brief": "GPQA 90.9，LMArena Agent -8.3",
    "updated_at": "2026-08-24",
    "tier": {
     "key": "tencent",
@@ -3935,7 +3959,7 @@
     "ecosystem": 68,
     "creative": 65
    },
-   "agent": 66,
+   "agent": 65,
    "brief": "GPQA 92.9，Code Migration 19.9",
    "updated_at": "2026-08-24",
    "price": {
