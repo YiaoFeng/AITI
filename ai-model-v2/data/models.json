@@ -1,6 +1,6 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
@@ -1560,6 +1560,12 @@
     "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
     "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
+   "price": {
+    "in": 8.0,
+    "out": 40.0,
+    "blended": 16.0,
+    "ctx": 1050000
+   },
    "boards": {
     "综合": 15,
     "纯能力": 14,
@@ -1636,9 +1642,9 @@
     "why": "思考模式更慢更贵，长文本场景未必用得上"
    },
    "price": {
-    "in": 0.192,
-    "out": 15.9,
-    "blended": 4.119,
+    "in": 1.5,
+    "out": 7.5,
+    "blended": 3.0,
     "ctx": 1048576
    },
    "boards": {
@@ -3335,9 +3341,9 @@
     "why": "开着思考会拉长响应时间，简单任务上不划算"
    },
    "price": {
-    "in": 0.007,
-    "out": 5.8,
-    "blended": 1.4553,
+    "in": 0.62,
+    "out": 2.42,
+    "blended": 1.07,
     "ctx": 1048576
    },
    "boards": {
