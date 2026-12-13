@@ -4,8 +4,8 @@
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261212",
-  "boards_as_of": "20261213"
+  "usage_as_of": "20261213",
+  "boards_as_of": "20261214"
  },
  "dims": [
   "reasoning",
@@ -23,61 +23,8 @@
   "privacy": "由 本土化 70% + API稳定性 30% 推算（榜单无独立隐私维度）",
   "creative": "由 中文能力 45% + 实际调用 30% + 趋势热度 25% 推算（榜单无独立创意维度）"
  },
- "count": 138,
+ "count": 139,
  "models": [
-  {
-   "name": "DeepSeek V4.1 Flash",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 79,
-    "coding": 82,
-    "chinese": 90,
-    "multimodal": 92,
-    "longtext": 90,
-    "cost": 88,
-    "speed": 94,
-    "privacy": 87,
-    "ecosystem": 90,
-    "creative": 92
-   },
-   "agent": 86,
-   "brief": "AutomationBench 68.9 全场第一，DeepSWE 77.0",
-   "updated_at": "2026-10-17",
-   "tier": {
-    "key": "deepseek",
-    "label": "双版本搭配",
-    "how": "Pro 和 Flash 是两个独立模型，按任务分派",
-    "advice": "日常问答走 Flash，难题再交给 Pro",
-    "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
-   },
-   "price": {
-    "in": 0.05,
-    "out": 0.48,
-    "blended": 0.1575,
-    "ctx": 1048576
-   },
-   "boards": {
-    "综合": 16,
-    "纯能力": 22,
-    "Agent": 11,
-    "文档": 19,
-    "中文写作": 19,
-    "开源": 1,
-    "调用量": 1
-   },
-   "hot": {
-    "rank": 1,
-    "score": 90.71,
-    "as_of": "20261212",
-    "change": 60.7,
-    "days": 87
-   },
-   "open": {
-    "open": true,
-    "license": "MIT"
-   },
-   "power": 88
-  },
   {
    "name": "Claude Opus 5.5",
    "vendor": "海外",
@@ -94,7 +41,7 @@
     "creative": 84
    },
    "agent": 97,
-   "brief": "HLE 61.4 全场第一，SciCode 66.9 全场第一",
+   "brief": "HLE 61.4 全场第一，APEX-SWE 67.6 全场第一",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "anthropic",
@@ -110,21 +57,21 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 2,
-    "纯能力": 2,
+    "综合": 3,
+    "纯能力": 3,
     "编程": 4,
-    "Agent": 2,
+    "Agent": 3,
     "科学": 7,
-    "文档": 6,
-    "中文写作": 10,
+    "文档": 7,
+    "中文写作": 11,
     "调用量": 5
    },
    "hot": {
     "rank": 5,
-    "score": 22.02,
-    "as_of": "20261212",
-    "change": 301.8,
-    "days": 79
+    "score": 16.17,
+    "as_of": "20261213",
+    "change": 195.1,
+    "days": 80
    },
    "power": 88
   },
@@ -144,7 +91,7 @@
     "creative": 88
    },
    "agent": 93,
-   "brief": "lb_code 91.0 前三，LMArena Agent 21.0 前三",
+   "brief": "lb_code 91.0 前三，HLE-Diamond 69.1",
    "updated_at": "2026-10-29",
    "tier": {
     "key": "google",
@@ -160,10 +107,10 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 4,
-    "纯能力": 4,
+    "综合": 5,
+    "纯能力": 5,
     "编程": 7,
-    "Agent": 3,
+    "Agent": 5,
     "科学": 3,
     "中文写作": 2
    },
@@ -176,7 +123,7 @@
     "reasoning": 88,
     "coding": 88,
     "chinese": 96,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 85,
     "cost": 74,
     "speed": 93,
@@ -201,9 +148,9 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 5,
+    "综合": 6,
     "纯能力": 8,
-    "编程": 11,
+    "编程": 10,
     "Agent": 8,
     "科学": 9,
     "中文写作": 3
@@ -211,145 +158,13 @@
    "power": 88
   },
   {
-   "name": "Gemini 4 Neon",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 92,
-    "coding": 91,
-    "chinese": 96,
-    "multimodal": 92,
-    "longtext": 85,
-    "cost": 69,
-    "speed": 82,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 88
-   },
-   "agent": 93,
-   "brief": "Vibe Code 80.2 前三，HLE-Diamond 71.3",
-   "updated_at": "2026-11-20",
-   "tier": {
-    "key": "google",
-    "label": "思考预算",
-    "how": "thinking budget 可以调，也能设成 0 直接关掉",
-    "advice": "批量跑的小任务关掉，需要多步推理的再开",
-    "why": "思考档位越高延迟越明显，价格随推理 token 一起上涨"
-   },
-   "price": {
-    "in": 3.0,
-    "out": 15.0,
-    "blended": 6.0,
-    "ctx": 1048576
-   },
-   "boards": {
-    "综合": 3,
-    "纯能力": 3,
-    "编程": 5,
-    "Agent": 4,
-    "科学": 4,
-    "中文写作": 1,
-    "调用量": 16
-   },
-   "hot": {
-    "rank": 16,
-    "score": 3.16,
-    "as_of": "20261212",
-    "change": 115.0,
-    "days": 16
-   },
-   "power": 88
-  },
-  {
-   "name": "GPT-6 Astra",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 90,
-    "coding": 90,
-    "chinese": 87,
-    "multimodal": 97,
-    "longtext": 88,
-    "cost": 60,
-    "speed": 69,
-    "privacy": 77,
-    "ecosystem": 92,
-    "creative": 92
-   },
-   "agent": 90,
-   "brief": "MysteryMechanism 53.1 全场第一，IOI 100.0 全场第一",
-   "updated_at": "2026-09-04",
-   "tier": {
-    "key": "openai",
-    "label": "推理档位",
-    "how": "reasoning_effort 有 low / medium / high 三档",
-    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
-    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
-   },
-   "price": {
-    "in": 10.0,
-    "out": 50.0,
-    "blended": 20.0,
-    "ctx": 1050000
-   },
-   "boards": {
-    "综合": 11,
-    "纯能力": 7,
-    "编程": 12,
-    "Agent": 7,
-    "科学": 8,
-    "中文写作": 9
-   },
-   "power": 87
-  },
-  {
-   "name": "Claude Fable 5.1",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 89,
-    "coding": 89,
-    "chinese": 84,
-    "multimodal": 93,
-    "longtext": 94,
-    "cost": 60,
-    "speed": 74,
-    "privacy": 73,
-    "ecosystem": 89,
-    "creative": 88
-   },
-   "agent": 90,
-   "brief": "ProofBench 100.0 全场第一，SciCode 63.1 前三",
-   "updated_at": "2026-09-02",
-   "tier": {
-    "key": "anthropic",
-    "label": "思考预算",
-    "how": "能给思考过程设一个 token 上限，也能整个关掉",
-    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
-    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
-   },
-   "price": {
-    "in": 10.0,
-    "out": 50.0,
-    "blended": 20.0,
-    "ctx": 1000000
-   },
-   "boards": {
-    "综合": 10,
-    "纯能力": 6,
-    "编程": 13,
-    "Agent": 6,
-    "科学": 11,
-    "文档": 5,
-    "中文写作": 12
-   },
-   "power": 86
-  },
-  {
    "name": "Gemini 4 Argon",
    "vendor": "海外",
    "score": {
     "reasoning": 89,
-    "coding": 88,
+    "coding": 87,
     "chinese": 96,
-    "multimodal": 92,
+    "multimodal": 100,
     "longtext": 86,
     "cost": 67,
     "speed": 74,
@@ -374,61 +189,103 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 8,
+    "综合": 10,
     "纯能力": 10,
-    "编程": 10,
-    "Agent": 13,
+    "编程": 12,
+    "Agent": 14,
     "科学": 12,
     "中文写作": 4
    },
-   "power": 86
+   "power": 87
   },
   {
-   "name": "GPT-6.2 Sol",
+   "name": "Gemini 4 Neon",
    "vendor": "海外",
    "score": {
-    "reasoning": 88,
+    "reasoning": 92,
     "coding": 91,
-    "chinese": 93,
-    "multimodal": 92,
+    "chinese": 96,
+    "multimodal": 90,
     "longtext": 85,
-    "cost": 72,
-    "speed": 72,
+    "cost": 69,
+    "speed": 82,
     "privacy": 83,
     "ecosystem": 80,
-    "creative": 86
+    "creative": 88
    },
-   "agent": 82,
-   "brief": "LMArena Code 1752.6 全场第一，GPQA 96.0",
-   "updated_at": "2026-11-18",
+   "agent": 93,
+   "brief": "HLE-Diamond 71.3，Vibe Code 80.2",
+   "updated_at": "2026-11-20",
    "tier": {
-    "key": "openai",
-    "label": "推理档位",
-    "how": "reasoning_effort 有 low / medium / high 三档",
-    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
-    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
+    "key": "google",
+    "label": "思考预算",
+    "how": "thinking budget 可以调，也能设成 0 直接关掉",
+    "advice": "批量跑的小任务关掉，需要多步推理的再开",
+    "why": "思考档位越高延迟越明显，价格随推理 token 一起上涨"
    },
    "price": {
-    "in": 2.0,
-    "out": 10.0,
-    "blended": 4.0,
-    "ctx": 1050000
+    "in": 3.0,
+    "out": 15.0,
+    "blended": 6.0,
+    "ctx": 1048576
    },
    "boards": {
-    "综合": 7,
-    "纯能力": 9,
-    "编程": 6,
-    "Agent": 19,
-    "科学": 6,
-    "中文写作": 7,
-    "调用量": 19
+    "综合": 4,
+    "纯能力": 4,
+    "编程": 5,
+    "Agent": 4,
+    "科学": 4,
+    "中文写作": 1,
+    "调用量": 16
    },
    "hot": {
-    "rank": 19,
-    "score": 2.17,
-    "as_of": "20261212",
-    "change": -17.5,
-    "days": 16
+    "rank": 16,
+    "score": 2.18,
+    "as_of": "20261213",
+    "change": 48.3,
+    "days": 17
+   },
+   "power": 87
+  },
+  {
+   "name": "Claude Fable 5.1",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 89,
+    "coding": 89,
+    "chinese": 84,
+    "multimodal": 94,
+    "longtext": 94,
+    "cost": 60,
+    "speed": 74,
+    "privacy": 73,
+    "ecosystem": 89,
+    "creative": 88
+   },
+   "agent": 90,
+   "brief": "ProofBench 100.0 全场第一，SciCode 63.1 前三",
+   "updated_at": "2026-09-02",
+   "tier": {
+    "key": "anthropic",
+    "label": "思考预算",
+    "how": "能给思考过程设一个 token 上限，也能整个关掉",
+    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
+    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+   },
+   "price": {
+    "in": 10.0,
+    "out": 50.0,
+    "blended": 20.0,
+    "ctx": 1000000
+   },
+   "boards": {
+    "综合": 9,
+    "纯能力": 7,
+    "编程": 11,
+    "Agent": 6,
+    "科学": 11,
+    "文档": 6,
+    "中文写作": 14
    },
    "power": 86
   },
@@ -439,7 +296,7 @@
     "reasoning": 93,
     "coding": 94,
     "chinese": 86,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 85,
     "cost": 62,
     "speed": 80,
@@ -448,7 +305,7 @@
     "creative": 82
    },
    "agent": 100,
-   "brief": "HLE-Diamond 80.2 全场第一，Vibe Code 83.5 全场第一",
+   "brief": "HLE-Diamond 80.2 全场第一，ProgramBench 19.0 全场第一",
    "updated_at": "2026-11-20",
    "tier": {
     "key": "anthropic",
@@ -464,20 +321,20 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 1,
-    "纯能力": 1,
+    "综合": 2,
+    "纯能力": 2,
     "编程": 2,
     "Agent": 1,
     "科学": 5,
-    "中文写作": 23,
-    "调用量": 17
+    "中文写作": 25,
+    "调用量": 20
    },
    "hot": {
-    "rank": 17,
-    "score": 2.26,
-    "as_of": "20261212",
-    "change": 26.3,
-    "days": 31
+    "rank": 20,
+    "score": 1.53,
+    "as_of": "20261213",
+    "change": -14.5,
+    "days": 32
    },
    "power": 86
   },
@@ -488,7 +345,7 @@
     "reasoning": 91,
     "coding": 94,
     "chinese": 94,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 85,
     "cost": 62,
     "speed": 68,
@@ -513,33 +370,33 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 6,
-    "纯能力": 5,
+    "综合": 7,
+    "纯能力": 6,
     "编程": 3,
-    "Agent": 12,
+    "Agent": 13,
     "科学": 2,
-    "中文写作": 5
+    "中文写作": 6
    },
    "power": 86
   },
   {
-   "name": "GPT-6.1 Sol",
+   "name": "GPT-6.3 Astra",
    "vendor": "海外",
    "score": {
-    "reasoning": 87,
-    "coding": 86,
+    "reasoning": 94,
+    "coding": 94,
     "chinese": 89,
     "multimodal": 94,
-    "longtext": 91,
-    "cost": 72,
-    "speed": 72,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
     "privacy": 83,
     "ecosystem": 80,
     "creative": 84
    },
-   "agent": 87,
-   "brief": "FrontierMath T4 100.0 全场第一，IOI 96.9 前三",
-   "updated_at": "2026-10-06",
+   "agent": 99,
+   "brief": "MysteryMechanism 60.8 全场第一，Vibe Code 85.2 全场第一",
+   "updated_at": "2026-11-20",
    "tier": {
     "key": "openai",
     "label": "推理档位",
@@ -548,27 +405,160 @@
     "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
    "price": {
-    "in": 2.0,
-    "out": 10.0,
-    "blended": 4.0,
+    "in": 8.0,
+    "out": 40.0,
+    "blended": 16.0,
     "ctx": 1050000
    },
    "boards": {
-    "综合": 13,
-    "纯能力": 12,
-    "编程": 16,
-    "Agent": 9,
-    "科学": 10,
-    "文档": 18,
-    "中文写作": 11,
-    "调用量": 24
+    "综合": 1,
+    "纯能力": 1,
+    "编程": 1,
+    "Agent": 2,
+    "科学": 1,
+    "中文写作": 13,
+    "调用量": 15
    },
    "hot": {
-    "rank": 24,
-    "score": 1.09,
-    "as_of": "20261212",
-    "change": -81.5,
-    "days": 67
+    "rank": 15,
+    "score": 2.59,
+    "as_of": "20261213"
+   },
+   "power": 86
+  },
+  {
+   "name": "Claude Fable 5",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 85,
+    "coding": 86,
+    "chinese": 84,
+    "multimodal": 94,
+    "longtext": 90,
+    "cost": 60,
+    "speed": 73,
+    "privacy": 73,
+    "ecosystem": 88,
+    "creative": 88
+   },
+   "agent": 82,
+   "brief": "HLE 55.5，APEX-SWE 58.9",
+   "updated_at": "2026-09-01",
+   "tier": {
+    "key": "anthropic",
+    "label": "思考预算",
+    "how": "能给思考过程设一个 token 上限，也能整个关掉",
+    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
+    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+   },
+   "price": {
+    "in": 10.0,
+    "out": 50.0,
+    "blended": 20.0,
+    "ctx": 1000000
+   },
+   "boards": {
+    "综合": 16,
+    "纯能力": 16,
+    "编程": 22,
+    "Agent": 19,
+    "科学": 14,
+    "文档": 24,
+    "中文写作": 16
+   },
+   "power": 85
+  },
+  {
+   "name": "GPT-6 Astra",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 90,
+    "coding": 89,
+    "chinese": 87,
+    "multimodal": 81,
+    "longtext": 88,
+    "cost": 60,
+    "speed": 69,
+    "privacy": 77,
+    "ecosystem": 92,
+    "creative": 92
+   },
+   "agent": 89,
+   "brief": "IOI 100.0 全场第一，MysteryMechanism 53.1 前三",
+   "updated_at": "2026-09-04",
+   "tier": {
+    "key": "openai",
+    "label": "推理档位",
+    "how": "reasoning_effort 有 low / medium / high 三档",
+    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
+    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
+   },
+   "price": {
+    "in": 10.0,
+    "out": 50.0,
+    "blended": 20.0,
+    "ctx": 1050000
+   },
+   "boards": {
+    "综合": 12,
+    "纯能力": 11,
+    "编程": 13,
+    "Agent": 9,
+    "科学": 8,
+    "中文写作": 10
+   },
+   "power": 85
+  },
+  {
+   "name": "DeepSeek V4.1 Flash",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 79,
+    "coding": 82,
+    "chinese": 90,
+    "multimodal": 60,
+    "longtext": 90,
+    "cost": 88,
+    "speed": 94,
+    "privacy": 87,
+    "ecosystem": 90,
+    "creative": 92
+   },
+   "agent": 86,
+   "brief": "AutomationBench 68.9 全场第一，DeepSWE 77.0",
+   "updated_at": "2026-10-17",
+   "tier": {
+    "key": "deepseek",
+    "label": "双版本搭配",
+    "how": "Pro 和 Flash 是两个独立模型，按任务分派",
+    "advice": "日常问答走 Flash，难题再交给 Pro",
+    "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
+   },
+   "price": {
+    "in": 0.05,
+    "out": 0.48,
+    "blended": 0.1575,
+    "ctx": 1048576
+   },
+   "boards": {
+    "综合": 21,
+    "纯能力": 23,
+    "Agent": 12,
+    "文档": 20,
+    "中文写作": 21,
+    "开源": 1,
+    "调用量": 1
+   },
+   "hot": {
+    "rank": 1,
+    "score": 90.0,
+    "as_of": "20261213",
+    "change": 59.5,
+    "days": 88
+   },
+   "open": {
+    "open": true,
+    "license": "MIT"
    },
    "power": 85
   },
@@ -579,7 +569,7 @@
     "reasoning": 84,
     "coding": 86,
     "chinese": 89,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 92,
     "cost": 77,
     "speed": 75,
@@ -597,34 +587,34 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 14,
+    "综合": 13,
     "纯能力": 15,
     "编程": 14,
     "Agent": 15,
     "科学": 17,
-    "文档": 10,
-    "中文写作": 13
+    "文档": 11,
+    "中文写作": 15
    },
    "power": 85
   },
   {
-   "name": "GPT-6.1 Terra",
+   "name": "GPT-6.2 Sol",
    "vendor": "海外",
    "score": {
-    "reasoning": 85,
-    "coding": 89,
-    "chinese": 87,
-    "multimodal": 91,
-    "longtext": 90,
-    "cost": 77,
-    "speed": 78,
+    "reasoning": 88,
+    "coding": 91,
+    "chinese": 93,
+    "multimodal": 90,
+    "longtext": 85,
+    "cost": 72,
+    "speed": 72,
     "privacy": 83,
     "ecosystem": 80,
-    "creative": 82
+    "creative": 86
    },
-   "agent": 87,
-   "brief": "lb_code 89.2，TB Science (AA) 57.6",
-   "updated_at": "2026-10-27",
+   "agent": 81,
+   "brief": "LMArena Code 1752.6 全场第一，GPQA 96.0",
+   "updated_at": "2026-11-18",
    "tier": {
     "key": "openai",
     "label": "推理档位",
@@ -633,110 +623,35 @@
     "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
    "price": {
-    "in": 1.0,
-    "out": 5.0,
-    "blended": 2.0,
+    "in": 2.0,
+    "out": 10.0,
+    "blended": 4.0,
     "ctx": 1050000
    },
    "boards": {
-    "综合": 12,
-    "纯能力": 13,
-    "编程": 8,
-    "Agent": 10,
-    "科学": 16,
-    "文档": 22,
-    "中文写作": 21
-   },
-   "power": 85
-  },
-  {
-   "name": "腾讯混元 Hy4",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 74,
-    "coding": 86,
-    "chinese": 93,
-    "multimodal": 92,
-    "longtext": 85,
-    "cost": 81,
-    "speed": 82,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 86
-   },
-   "agent": 81,
-   "brief": "DeepSWE 74.9，LMArena Agent 6.0",
-   "updated_at": "2026-11-20",
-   "tier": {
-    "key": "tencent",
-    "label": "思考开关",
-    "how": "支持思考模式切换",
-    "advice": "日常对话关掉，复杂任务再开",
-    "why": "思考模式消耗更高，简单场景没必要"
-   },
-   "price": {
-    "in": 0.417,
-    "out": 1.2505,
-    "blended": 0.6254,
-    "ctx": 1048576
-   },
-   "boards": {
-    "综合": 27,
-    "纯能力": 26,
-    "编程": 18,
+    "综合": 8,
+    "纯能力": 9,
+    "编程": 6,
     "Agent": 20,
-    "中文写作": 6
+    "科学": 6,
+    "中文写作": 8,
+    "调用量": 21
+   },
+   "hot": {
+    "rank": 21,
+    "score": 1.39,
+    "as_of": "20261213",
+    "change": -47.1,
+    "days": 17
    },
    "power": 85
-  },
-  {
-   "name": "Claude Fable 5",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 85,
-    "coding": 85,
-    "chinese": 84,
-    "multimodal": 93,
-    "longtext": 90,
-    "cost": 60,
-    "speed": 73,
-    "privacy": 73,
-    "ecosystem": 88,
-    "creative": 88
-   },
-   "agent": 82,
-   "brief": "HLE 55.5，SciCode 61.0",
-   "updated_at": "2026-09-01",
-   "tier": {
-    "key": "anthropic",
-    "label": "思考预算",
-    "how": "能给思考过程设一个 token 上限，也能整个关掉",
-    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
-    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
-   },
-   "price": {
-    "in": 10.0,
-    "out": 50.0,
-    "blended": 20.0,
-    "ctx": 1000000
-   },
-   "boards": {
-    "综合": 18,
-    "纯能力": 16,
-    "编程": 23,
-    "Agent": 18,
-    "科学": 14,
-    "文档": 23,
-    "中文写作": 14
-   },
-   "power": 84
   },
   {
    "name": "智谱 GLM-5.3-Flash",
    "vendor": "国产",
    "score": {
     "reasoning": 72,
-    "coding": 74,
+    "coding": 75,
     "chinese": 94,
     "multimodal": 89,
     "longtext": 87,
@@ -747,7 +662,7 @@
     "creative": 93
    },
    "agent": 72,
-   "brief": "IOI 52.5，GPQA 91.2",
+   "brief": "APEX-SWE 46.1，GPQA 91.2",
    "updated_at": "2026-08-26",
    "tier": {
     "key": "zhipu",
@@ -763,19 +678,60 @@
     "ctx": 1048576
    },
    "boards": {
-    "开源": 14,
-    "调用量": 2
+    "开源": 10,
+    "调用量": 3
    },
    "hot": {
-    "rank": 2,
-    "score": 39.23,
-    "as_of": "20261212",
-    "change": -7.4,
-    "days": 79
+    "rank": 3,
+    "score": 26.64,
+    "as_of": "20261213",
+    "change": -37.1,
+    "days": 80
    },
    "open": {
     "open": true,
     "license": "MIT"
+   },
+   "power": 84
+  },
+  {
+   "name": "GPT-5.6 Terra",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 78,
+    "coding": 84,
+    "chinese": 89,
+    "multimodal": 81,
+    "longtext": 91,
+    "cost": 71,
+    "speed": 82,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 84
+   },
+   "agent": 73,
+   "brief": "IOI 87.6，lb_reason 90.6",
+   "updated_at": "2026-09-18",
+   "tier": {
+    "key": "openai",
+    "label": "推理档位",
+    "how": "reasoning_effort 有 low / medium / high 三档",
+    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
+    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
+   },
+   "price": {
+    "in": 2.0,
+    "out": 12.0,
+    "blended": 4.5,
+    "ctx": 1050000
+   },
+   "boards": {
+    "综合": 27,
+    "纯能力": 26,
+    "编程": 23,
+    "科学": 26,
+    "文档": 16,
+    "中文写作": 20
    },
    "power": 84
   },
@@ -786,7 +742,7 @@
     "reasoning": 78,
     "coding": 83,
     "chinese": 84,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 92,
     "cost": 72,
     "speed": 86,
@@ -811,13 +767,13 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 19,
+    "综合": 18,
     "纯能力": 20,
-    "编程": 24,
-    "Agent": 17,
+    "编程": 28,
+    "Agent": 18,
     "科学": 22,
-    "文档": 9,
-    "中文写作": 26
+    "文档": 10,
+    "中文写作": 27
    },
    "power": 84
   },
@@ -853,65 +809,65 @@
     "ctx": 1050000
    },
    "boards": {
-    "文档": 11,
-    "调用量": 3
+    "文档": 12,
+    "调用量": 2
    },
    "hot": {
-    "rank": 3,
-    "score": 34.87,
-    "as_of": "20261212",
-    "change": 429.1,
-    "days": 79
+    "rank": 2,
+    "score": 30.56,
+    "as_of": "20261213",
+    "change": 363.7,
+    "days": 80
    },
    "power": 84
   },
   {
-   "name": "Claude Sonnet 5.5",
+   "name": "GPT-6.1 Sol",
    "vendor": "海外",
    "score": {
-    "reasoning": 88,
-    "coding": 88,
-    "chinese": 78,
-    "multimodal": 85,
-    "longtext": 90,
+    "reasoning": 87,
+    "coding": 85,
+    "chinese": 89,
+    "multimodal": 81,
+    "longtext": 91,
     "cost": 72,
-    "speed": 86,
+    "speed": 72,
     "privacy": 83,
     "ecosystem": 80,
-    "creative": 77
+    "creative": 84
    },
-   "agent": 91,
-   "brief": "Code Migration 69.8 全场第一，ProofBench 100.0 前三",
+   "agent": 87,
+   "brief": "FrontierMath T4 100.0 全场第一，IOI 96.9 前三",
    "updated_at": "2026-10-06",
    "tier": {
-    "key": "anthropic",
-    "label": "思考预算",
-    "how": "能给思考过程设一个 token 上限，也能整个关掉",
-    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
-    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+    "key": "openai",
+    "label": "推理档位",
+    "how": "reasoning_effort 有 low / medium / high 三档",
+    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
+    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
    "price": {
     "in": 2.0,
     "out": 10.0,
     "blended": 4.0,
-    "ctx": 1000000
+    "ctx": 1050000
    },
    "boards": {
-    "综合": 9,
-    "纯能力": 11,
-    "编程": 9,
-    "Agent": 5,
-    "科学": 13,
-    "文档": 20,
-    "中文写作": 29,
-    "调用量": 8
+    "综合": 14,
+    "纯能力": 13,
+    "编程": 17,
+    "Agent": 10,
+    "科学": 10,
+    "文档": 19,
+    "中文写作": 12,
+    "调用量": 25
    },
    "hot": {
-    "rank": 8,
-    "score": 11.1,
-    "as_of": "20261212",
-    "change": 376.4,
-    "days": 67
+    "rank": 25,
+    "score": 0.71,
+    "as_of": "20261213",
+    "change": -87.9,
+    "days": 68
    },
    "power": 84
   },
@@ -930,7 +886,7 @@
     "ecosystem": 80,
     "creative": 84
    },
-   "agent": 76,
+   "agent": 77,
    "brief": "DeepSWE 78.8 前三，HLE 50.1",
    "updated_at": "2026-10-13",
    "price": {
@@ -940,45 +896,52 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 25,
-    "纯能力": 23,
+    "综合": 24,
+    "纯能力": 22,
     "编程": 26,
+    "Agent": 29,
     "科学": 23,
-    "中文写作": 16
+    "中文写作": 18
    },
    "power": 84
   },
   {
-   "name": "MiniMax-M4",
+   "name": "腾讯混元 Hy4",
    "vendor": "国产",
    "score": {
-    "reasoning": 83,
-    "coding": 85,
-    "chinese": 92,
-    "multimodal": 92,
+    "reasoning": 74,
+    "coding": 86,
+    "chinese": 93,
+    "multimodal": 90,
     "longtext": 85,
-    "cost": 77,
-    "speed": 75,
+    "cost": 81,
+    "speed": 82,
     "privacy": 83,
     "ecosystem": 80,
-    "creative": 85
+    "creative": 86
    },
-   "agent": 85,
-   "brief": "LMArena Code 1732.3 前三，TB Science (AA) 43.3",
+   "agent": 80,
+   "brief": "DeepSWE 74.9，LMArena Agent 5.6",
    "updated_at": "2026-11-20",
+   "tier": {
+    "key": "tencent",
+    "label": "思考开关",
+    "how": "支持思考模式切换",
+    "advice": "日常对话关掉，复杂任务再开",
+    "why": "思考模式消耗更高，简单场景没必要"
+   },
    "price": {
-    "in": 0.8,
-    "out": 3.1,
-    "blended": 1.375,
-    "ctx": 1000000
+    "in": 0.417,
+    "out": 1.2505,
+    "blended": 0.6254,
+    "ctx": 1048576
    },
    "boards": {
-    "综合": 17,
-    "纯能力": 17,
-    "编程": 20,
-    "Agent": 14,
-    "科学": 19,
-    "中文写作": 8
+    "综合": 30,
+    "纯能力": 25,
+    "编程": 16,
+    "Agent": 21,
+    "中文写作": 7
    },
    "power": 84
   },
@@ -989,7 +952,7 @@
     "reasoning": 81,
     "coding": 87,
     "chinese": 85,
-    "multimodal": 78,
+    "multimodal": 81,
     "longtext": 92,
     "cost": 64,
     "speed": 84,
@@ -1014,13 +977,13 @@
     "ctx": 1050000
    },
    "boards": {
-    "综合": 21,
+    "综合": 20,
     "纯能力": 19,
-    "编程": 17,
-    "Agent": 22,
+    "编程": 18,
+    "Agent": 23,
     "科学": 21,
-    "文档": 7,
-    "中文写作": 15
+    "文档": 8,
+    "中文写作": 17
    },
    "power": 83
   },
@@ -1028,10 +991,10 @@
    "name": "Gemini 3.7 Flash",
    "vendor": "海外",
    "score": {
-    "reasoning": 75,
+    "reasoning": 76,
     "coding": 80,
     "chinese": 81,
-    "multimodal": 93,
+    "multimodal": 94,
     "longtext": 89,
     "cost": 80,
     "speed": 100,
@@ -1039,7 +1002,7 @@
     "ecosystem": 76,
     "creative": 79
    },
-   "agent": 73,
+   "agent": 74,
    "brief": "GPQA 94.5，IOI 67.8",
    "updated_at": "2026-08-28",
    "tier": {
@@ -1056,9 +1019,9 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 29,
-    "文档": 28,
-    "中文写作": 25
+    "综合": 28,
+    "文档": 29,
+    "中文写作": 26
    },
    "power": 83
   },
@@ -1067,7 +1030,7 @@
    "vendor": "海外",
    "score": {
     "reasoning": 77,
-    "coding": 80,
+    "coding": 79,
     "chinese": 84,
     "multimodal": 94,
     "longtext": 88,
@@ -1094,11 +1057,10 @@
     "ctx": 1048576
    },
    "boards": {
-    "综合": 28,
-    "纯能力": 28,
+    "综合": 29,
+    "纯能力": 29,
     "Agent": 25,
-    "文档": 30,
-    "中文写作": 20
+    "中文写作": 22
    },
    "power": 83
   },
@@ -1107,9 +1069,9 @@
    "vendor": "海外",
    "score": {
     "reasoning": 78,
-    "coding": 82,
+    "coding": 81,
     "chinese": 85,
-    "multimodal": 93,
+    "multimodal": 94,
     "longtext": 91,
     "cost": 77,
     "speed": 88,
@@ -1118,7 +1080,7 @@
     "creative": 81
    },
    "agent": 77,
-   "brief": "DeepSWE 75.4，MysteryMechanism 36.0",
+   "brief": "DeepSWE 75.4，HLE 48.7",
    "updated_at": "2026-09-03",
    "price": {
     "in": 1.25,
@@ -1129,60 +1091,17 @@
    "boards": {
     "综合": 22,
     "纯能力": 24,
-    "编程": 29,
-    "Agent": 30,
     "科学": 29,
-    "文档": 14,
-    "中文写作": 17,
+    "文档": 15,
+    "中文写作": 19,
     "调用量": 23
    },
    "hot": {
     "rank": 23,
-    "score": 1.09,
-    "as_of": "20261212",
-    "change": -60.4,
-    "days": 87
-   },
-   "power": 83
-  },
-  {
-   "name": "GPT-5.6 Terra",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 78,
-    "coding": 85,
-    "chinese": 89,
-    "multimodal": 78,
-    "longtext": 91,
-    "cost": 71,
-    "speed": 82,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 84
-   },
-   "agent": 73,
-   "brief": "IOI 87.6，lb_reason 90.6",
-   "updated_at": "2026-09-18",
-   "tier": {
-    "key": "openai",
-    "label": "推理档位",
-    "how": "reasoning_effort 有 low / medium / high 三档",
-    "advice": "日常挂 medium，只有反复卡壳的难题才升到 high",
-    "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
-   },
-   "price": {
-    "in": 2.0,
-    "out": 12.0,
-    "blended": 4.5,
-    "ctx": 1050000
-   },
-   "boards": {
-    "综合": 26,
-    "纯能力": 25,
-    "编程": 19,
-    "科学": 26,
-    "文档": 15,
-    "中文写作": 18
+    "score": 1.04,
+    "as_of": "20261213",
+    "change": -62.2,
+    "days": 88
    },
    "power": 83
   },
@@ -1191,7 +1110,7 @@
    "vendor": "海外",
    "score": {
     "reasoning": 73,
-    "coding": 80,
+    "coding": 79,
     "chinese": 80,
     "multimodal": 87,
     "longtext": 84,
@@ -1201,7 +1120,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 66,
+   "agent": 67,
    "brief": "SciCode 58.8，HLE 46.2",
    "updated_at": "2026-09-18",
    "price": {
@@ -1213,13 +1132,63 @@
    "power": 83
   },
   {
+   "name": "Claude Sonnet 5.5",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 87,
+    "coding": 89,
+    "chinese": 78,
+    "multimodal": 81,
+    "longtext": 90,
+    "cost": 72,
+    "speed": 86,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 77
+   },
+   "agent": 90,
+   "brief": "Code Migration 69.8 全场第一，ProofBench 100.0 前三",
+   "updated_at": "2026-10-06",
+   "tier": {
+    "key": "anthropic",
+    "label": "思考预算",
+    "how": "能给思考过程设一个 token 上限，也能整个关掉",
+    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
+    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+   },
+   "price": {
+    "in": 2.0,
+    "out": 10.0,
+    "blended": 4.0,
+    "ctx": 1000000
+   },
+   "boards": {
+    "综合": 11,
+    "纯能力": 12,
+    "编程": 9,
+    "Agent": 7,
+    "科学": 13,
+    "文档": 21,
+    "中文写作": 29,
+    "调用量": 11
+   },
+   "hot": {
+    "rank": 11,
+    "score": 5.88,
+    "as_of": "20261213",
+    "change": 152.4,
+    "days": 68
+   },
+   "power": 83
+  },
+  {
    "name": "Qwen4-Max",
    "vendor": "国产",
    "score": {
     "reasoning": 80,
     "coding": 81,
     "chinese": 85,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 85,
     "cost": 76,
     "speed": 78,
@@ -1244,10 +1213,69 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 30,
+    "纯能力": 28,
+    "科学": 18
+   },
+   "power": 83
+  },
+  {
+   "name": "MiniMax-M4",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 82,
+    "coding": 85,
+    "chinese": 92,
+    "multimodal": 82,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 85
+   },
+   "agent": 83,
+   "brief": "LMArena Code 1732.3 前三，TB Science (AA) 43.3",
+   "updated_at": "2026-11-20",
+   "price": {
+    "in": 0.8,
+    "out": 3.1,
+    "blended": 1.375,
+    "ctx": 1000000
+   },
+   "boards": {
+    "综合": 19,
+    "纯能力": 18,
+    "编程": 20,
+    "Agent": 17,
+    "科学": 19,
+    "中文写作": 9
+   },
+   "power": 83
+  },
+  {
+   "name": "Step 5",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 76,
+    "coding": 85,
+    "chinese": 96,
+    "multimodal": 68,
+    "longtext": 98,
+    "cost": 80,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 88
+   },
+   "agent": 71,
+   "brief": "DeepSWE 74.8，HLE 46.5",
+   "updated_at": "2026-11-20",
+   "boards": {
+    "综合": 26,
     "纯能力": 27,
-    "科学": 18,
-    "中文写作": 24
+    "编程": 19,
+    "文档": 3,
+    "中文写作": 5
    },
    "power": 83
   },
@@ -1266,7 +1294,7 @@
     "ecosystem": 80,
     "creative": 83
    },
-   "agent": 75,
+   "agent": 76,
    "brief": "SciCode 59.0，MysteryMechanism 23.0",
    "updated_at": "2026-08-24",
    "tier": {
@@ -1283,55 +1311,19 @@
     "ctx": 1048576
    },
    "boards": {
-    "开源": 5,
-    "调用量": 18
+    "开源": 6,
+    "调用量": 17
    },
    "hot": {
-    "rank": 18,
-    "score": 2.19,
-    "as_of": "20261212",
-    "change": -35.8,
-    "days": 79
+    "rank": 17,
+    "score": 2.17,
+    "as_of": "20261213",
+    "change": -36.4,
+    "days": 80
    },
    "open": {
     "open": true,
     "license": "GLM-5.3 License（营收门槛）"
-   },
-   "power": 82
-  },
-  {
-   "name": "Qwen3.8-Max-0902",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 78,
-    "coding": 78,
-    "chinese": 88,
-    "multimodal": 86,
-    "longtext": 87,
-    "cost": 74,
-    "speed": 65,
-    "privacy": 87,
-    "ecosystem": 84,
-    "creative": 85
-   },
-   "agent": 77,
-   "brief": "TB2.1 官方 88.8 全场第一，FrontierMath T4 46.3",
-   "updated_at": "2026-09-02",
-   "tier": {
-    "key": "qwen",
-    "label": "思考开关",
-    "how": "深度思考模式可以开关",
-    "advice": "客服、摘要这类关掉，解题和写代码再开",
-    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
-   },
-   "price": {
-    "in": 2.0,
-    "out": 6.0,
-    "blended": 3.0,
-    "ctx": 1000000
-   },
-   "boards": {
-    "Agent": 27
    },
    "power": 82
   },
@@ -1351,7 +1343,7 @@
     "creative": 87
    },
    "agent": 71,
-   "brief": "GPQA 91.7，LMArena Agent -6.4",
+   "brief": "GPQA 91.7，LMArena Agent -6.5",
    "updated_at": "2026-09-07",
    "tier": {
     "key": "qwen",
@@ -1367,7 +1359,7 @@
     "ctx": 1000000
    },
    "boards": {
-    "开源": 11
+    "开源": 12
    },
    "open": {
     "open": true,
@@ -1409,6 +1401,41 @@
    "power": 82
   },
   {
+   "name": "Step 5 Preview",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 74,
+    "coding": 78,
+    "chinese": 82,
+    "multimodal": 82,
+    "longtext": 98,
+    "cost": 80,
+    "speed": 86,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 79
+   },
+   "agent": 77,
+   "brief": "Legal Research 47.6 前三，SciCode 58.9",
+   "updated_at": "2026-09-18",
+   "price": {
+    "in": 1.0,
+    "out": 2.7,
+    "blended": 1.425,
+    "ctx": 1048576
+   },
+   "boards": {
+    "Agent": 28,
+    "文档": 2,
+    "开源": 4
+   },
+   "open": {
+    "open": true,
+    "license": "StepFun Model License 1.0"
+   },
+   "power": 82
+  },
+  {
    "name": "Solar Mini 4",
    "vendor": "海外",
    "score": {
@@ -1433,7 +1460,7 @@
     "ctx": 524288
    },
    "boards": {
-    "文档": 12
+    "文档": 13
    },
    "power": 82
   },
@@ -1442,9 +1469,9 @@
    "vendor": "海外",
    "score": {
     "reasoning": 78,
-    "coding": 84,
+    "coding": 83,
     "chinese": 68,
-    "multimodal": 92,
+    "multimodal": 90,
     "longtext": 90,
     "cost": 95,
     "speed": 95,
@@ -1453,7 +1480,7 @@
     "creative": 71
    },
    "agent": 76,
-   "brief": "Vibe Code 76.6，ProofBench 89.0",
+   "brief": "APEX-SWE 55.1，ProofBench 89.0",
    "updated_at": "2026-10-08",
    "tier": {
     "key": "anthropic",
@@ -1469,19 +1496,18 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 24,
-    "纯能力": 30,
-    "编程": 22,
-    "文档": 21,
+    "综合": 25,
+    "编程": 24,
+    "文档": 22,
     "中文写作": 30,
     "调用量": 7
    },
    "hot": {
     "rank": 7,
-    "score": 12.8,
-    "as_of": "20261212",
-    "change": 99.7,
-    "days": 58
+    "score": 11.65,
+    "as_of": "20261213",
+    "change": 81.7,
+    "days": 59
    },
    "power": 82
   },
@@ -1519,40 +1545,39 @@
    "boards": {
     "综合": 23,
     "纯能力": 21,
-    "编程": 30,
-    "Agent": 21,
+    "Agent": 22,
     "科学": 20,
-    "文档": 4,
-    "中文写作": 22,
-    "调用量": 14
+    "文档": 5,
+    "中文写作": 24,
+    "调用量": 12
    },
    "hot": {
-    "rank": 14,
-    "score": 3.55,
-    "as_of": "20261212",
-    "change": -22.1,
-    "days": 44
+    "rank": 12,
+    "score": 3.65,
+    "as_of": "20261213",
+    "change": -20.0,
+    "days": 45
    },
    "power": 82
   },
   {
-   "name": "GPT-6.3 Astra",
+   "name": "GPT-6.1 Terra",
    "vendor": "海外",
    "score": {
-    "reasoning": 88,
-    "coding": 95,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 85,
+    "reasoning": 85,
+    "coding": 89,
+    "chinese": 87,
+    "multimodal": 68,
+    "longtext": 90,
     "cost": 77,
-    "speed": 75,
+    "speed": 78,
     "privacy": 83,
     "ecosystem": 80,
-    "creative": 78
+    "creative": 82
    },
-   "agent": 70,
-   "brief": "TB Science (AA) 82.9 全场第一，FrontierCode 2.0 48.4 前三",
-   "updated_at": "2026-11-20",
+   "agent": 87,
+   "brief": "lb_code 89.2，TB Science (AA) 57.6",
+   "updated_at": "2026-10-27",
    "tier": {
     "key": "openai",
     "label": "推理档位",
@@ -1561,17 +1586,19 @@
     "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
    "price": {
-    "in": 8.0,
-    "out": 40.0,
-    "blended": 16.0,
+    "in": 1.0,
+    "out": 5.0,
+    "blended": 2.0,
     "ctx": 1050000
    },
    "boards": {
     "综合": 15,
     "纯能力": 14,
-    "编程": 1,
-    "科学": 1,
-    "中文写作": 28
+    "编程": 8,
+    "Agent": 11,
+    "科学": 16,
+    "文档": 23,
+    "中文写作": 23
    },
    "power": 82
   },
@@ -1580,9 +1607,9 @@
    "vendor": "海外",
    "score": {
     "reasoning": 86,
-    "coding": 86,
+    "coding": 87,
     "chinese": 80,
-    "multimodal": 93,
+    "multimodal": 94,
     "longtext": 86,
     "cost": 65,
     "speed": 69,
@@ -1590,8 +1617,8 @@
     "ecosystem": 80,
     "creative": 73
    },
-   "agent": 83,
-   "brief": "ProofBench 99.0，ProgramBench 3.0",
+   "agent": 84,
+   "brief": "APEX-SWE 63.7 前三，ProofBench 99.0",
    "updated_at": "2026-09-01",
    "tier": {
     "key": "anthropic",
@@ -1607,12 +1634,12 @@
     "ctx": 1000000
    },
    "boards": {
-    "综合": 20,
-    "纯能力": 18,
+    "综合": 17,
+    "纯能力": 17,
     "编程": 21,
     "Agent": 16,
     "科学": 15,
-    "中文写作": 27
+    "中文写作": 28
    },
    "power": 81
   },
@@ -1621,7 +1648,7 @@
    "vendor": "国产",
    "score": {
     "reasoning": 78,
-    "coding": 79,
+    "coding": 80,
     "chinese": 85,
     "multimodal": 72,
     "longtext": 98,
@@ -1648,17 +1675,18 @@
     "ctx": 1048576
    },
    "boards": {
+    "纯能力": 30,
     "科学": 28,
     "文档": 1,
     "开源": 2,
-    "调用量": 12
+    "调用量": 9
    },
    "hot": {
-    "rank": 12,
-    "score": 3.91,
-    "as_of": "20261212",
-    "change": -24.1,
-    "days": 87
+    "rank": 9,
+    "score": 10.0,
+    "as_of": "20261213",
+    "change": 94.2,
+    "days": 88
    },
    "open": {
     "open": true,
@@ -1671,7 +1699,7 @@
    "vendor": "国产",
    "score": {
     "reasoning": 77,
-    "coding": 80,
+    "coding": 81,
     "chinese": 88,
     "multimodal": 91,
     "longtext": 84,
@@ -1682,7 +1710,7 @@
     "creative": 79
    },
    "agent": 75,
-   "brief": "IOI 68.9，MysteryMechanism 23.9",
+   "brief": "APEX-SWE 52.3，MysteryMechanism 23.9",
    "updated_at": "2026-08-24",
    "tier": {
     "key": "qwen",
@@ -1698,7 +1726,7 @@
     "ctx": 1000000
    },
    "boards": {
-    "开源": 4
+    "开源": 5
    },
    "open": {
     "open": true,
@@ -1738,7 +1766,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "开源": 7
+    "开源": 8
    },
    "open": {
     "open": true,
@@ -1747,36 +1775,38 @@
    "power": 81
   },
   {
-   "name": "Step 5 Preview",
+   "name": "Qwen3.8-Max-0902",
    "vendor": "国产",
    "score": {
-    "reasoning": 73,
+    "reasoning": 78,
     "coding": 78,
-    "chinese": 82,
-    "multimodal": 69,
-    "longtext": 98,
-    "cost": 80,
-    "speed": 86,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 79
+    "chinese": 88,
+    "multimodal": 74,
+    "longtext": 87,
+    "cost": 74,
+    "speed": 65,
+    "privacy": 87,
+    "ecosystem": 84,
+    "creative": 85
    },
-   "agent": 71,
-   "brief": "SciCode 58.9，GPQA 93.5",
-   "updated_at": "2026-09-18",
+   "agent": 77,
+   "brief": "TB2.1 官方 88.8 全场第一，FrontierMath T4 46.3",
+   "updated_at": "2026-09-02",
+   "tier": {
+    "key": "qwen",
+    "label": "思考开关",
+    "how": "深度思考模式可以开关",
+    "advice": "客服、摘要这类关掉，解题和写代码再开",
+    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
+   },
    "price": {
-    "in": 1.0,
-    "out": 2.7,
-    "blended": 1.425,
-    "ctx": 1048576
+    "in": 2.0,
+    "out": 6.0,
+    "blended": 3.0,
+    "ctx": 1000000
    },
    "boards": {
-    "文档": 2,
-    "开源": 8
-   },
-   "open": {
-    "open": true,
-    "license": "StepFun Model License 1.0"
+    "Agent": 27
    },
    "power": 81
   },
@@ -1799,8 +1829,8 @@
    "brief": "TB2.1 官方 88.4 前三，DeepSWE 64.6",
    "updated_at": "2026-09-18",
    "boards": {
-    "Agent": 23,
-    "开源": 6
+    "Agent": 24,
+    "开源": 7
    },
    "open": {
     "open": true,
@@ -1834,8 +1864,8 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "boards": {
-    "文档": 29,
-    "开源": 15
+    "文档": 30,
+    "开源": 16
    },
    "open": {
     "open": true,
@@ -1844,11 +1874,52 @@
    "power": 80
   },
   {
+   "name": "Qwen3.8-27B",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 70,
+    "coding": 78,
+    "chinese": 82,
+    "multimodal": 76,
+    "longtext": 89,
+    "cost": 82,
+    "speed": 74,
+    "privacy": 85,
+    "ecosystem": 84,
+    "creative": 82
+   },
+   "agent": 71,
+   "brief": "APEX-SWE 50.7，lb_reason 80.0",
+   "updated_at": "2026-08-24",
+   "tier": {
+    "key": "qwen",
+    "label": "思考开关",
+    "how": "深度思考模式可以开关",
+    "advice": "客服、摘要这类关掉，解题和写代码再开",
+    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
+   },
+   "price": {
+    "in": 0.06,
+    "out": 1.96,
+    "blended": 0.535,
+    "ctx": 1024000
+   },
+   "boards": {
+    "文档": 27,
+    "开源": 15
+   },
+   "open": {
+    "open": true,
+    "license": "Apache-2.0"
+   },
+   "power": 80
+  },
+  {
    "name": "GPT-5.6 Luna",
    "vendor": "海外",
    "score": {
     "reasoning": 73,
-    "coding": 81,
+    "coding": 80,
     "chinese": 80,
     "multimodal": 71,
     "longtext": 92,
@@ -1875,7 +1946,7 @@
     "ctx": 1050000
    },
    "boards": {
-    "文档": 8
+    "文档": 9
    },
    "power": 80
   },
@@ -1895,7 +1966,7 @@
     "creative": 82
    },
    "agent": 54,
-   "brief": "TB2.1 官方 67.4，Code Migration 25.4",
+   "brief": "APEX-SWE 40.3，TB2.1 官方 67.4",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "moonshot",
@@ -1935,10 +2006,10 @@
     "creative": 78
    },
    "agent": 63,
-   "brief": "AutomationBench 37.2 前三，FrontierCode 2.0 11.6",
+   "brief": "AutomationBench 37.2，FrontierCode 2.0 11.6",
    "updated_at": "2026-09-18",
    "boards": {
-    "开源": 21
+    "开源": 22
    },
    "open": {
     "open": true,
@@ -1967,6 +2038,29 @@
    "power": 80
   },
   {
+   "name": "Agnes 2.5 Pro",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 69,
+    "coding": 77,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 91,
+    "cost": 97,
+    "speed": 84,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 56,
+   "brief": "TB2.1 官方 69.7，GPQA 90.5",
+   "updated_at": "2026-09-18",
+   "boards": {
+    "文档": 17
+   },
+   "power": 80
+  },
+  {
    "name": "Grok 4.7",
    "vendor": "海外",
    "score": {
@@ -1982,7 +2076,7 @@
     "creative": 82
    },
    "agent": 78,
-   "brief": "LMArena Code 1640.2，MysteryMechanism 25.2",
+   "brief": "APEX-SWE 53.4，HLE-Diamond 23.2",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "xai",
@@ -1999,14 +2093,14 @@
    },
    "boards": {
     "Agent": 26,
-    "调用量": 13
+    "调用量": 27
    },
    "hot": {
-    "rank": 13,
-    "score": 3.89,
-    "as_of": "20261212",
-    "change": 1668.2,
-    "days": 70
+    "rank": 27,
+    "score": 0.6,
+    "as_of": "20261213",
+    "change": 172.7,
+    "days": 71
    },
    "power": 80
   },
@@ -2035,8 +2129,8 @@
     "ctx": 1048576
    },
    "boards": {
-    "文档": 17,
-    "开源": 13
+    "文档": 18,
+    "开源": 14
    },
    "open": {
     "open": true,
@@ -2092,7 +2186,7 @@
     "ecosystem": 80,
     "creative": 77
    },
-   "agent": 72,
+   "agent": 71,
    "brief": "HLE 48.0，DeepSWE 73.7",
    "updated_at": "2026-10-20",
    "price": {
@@ -2103,14 +2197,14 @@
    },
    "boards": {
     "科学": 30,
-    "调用量": 21
+    "调用量": 19
    },
    "hot": {
-    "rank": 21,
-    "score": 1.63,
-    "as_of": "20261212",
-    "change": -85.8,
-    "days": 52
+    "rank": 19,
+    "score": 1.59,
+    "as_of": "20261213",
+    "change": -86.1,
+    "days": 53
    },
    "power": 80
   },
@@ -2139,7 +2233,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "文档": 24
+    "文档": 25
    },
    "power": 80
   },
@@ -2159,7 +2253,7 @@
     "creative": 78
    },
    "agent": 73,
-   "brief": "Legal Research 30.3，MysteryMechanism 22.1",
+   "brief": "Legal Research 30.3，HLE-Diamond 12.8",
    "updated_at": "2026-10-28",
    "price": {
     "in": 0.3,
@@ -2220,42 +2314,6 @@
    "power": 80
   },
   {
-   "name": "GLM-5.4",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 79,
-    "coding": 82,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 85,
-    "cost": 77,
-    "speed": 75,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 76,
-   "brief": "LMArena Code 1690.5，HLE-Diamond 36.9",
-   "updated_at": "2026-11-20",
-   "tier": {
-    "key": "zhipu",
-    "label": "思考开关",
-    "how": "深度思考模式可以开关",
-    "advice": "常规任务关掉，复杂推理再开",
-    "why": "开着思考会拉长响应时间，简单任务上不划算"
-   },
-   "price": {
-    "in": 1.4,
-    "out": 4.4,
-    "blended": 2.15,
-    "ctx": 1048576
-   },
-   "boards": {
-    "科学": 24
-   },
-   "power": 80
-  },
-  {
    "name": "Muse Ember 1.1",
    "vendor": "海外",
    "score": {
@@ -2270,7 +2328,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 78,
+   "agent": 77,
    "brief": "LMArena Code 1645.5，TB Science (AA) 27.1",
    "updated_at": "2026-11-20",
    "price": {
@@ -2280,18 +2338,17 @@
     "ctx": 1048576
    },
    "boards": {
-    "纯能力": 29,
-    "编程": 28,
-    "Agent": 24,
+    "编程": 29,
+    "Agent": 30,
     "科学": 27,
     "调用量": 4
    },
    "hot": {
     "rank": 4,
-    "score": 28.42,
-    "as_of": "20261212",
-    "change": 118.4,
-    "days": 1
+    "score": 24.57,
+    "as_of": "20261213",
+    "change": 88.9,
+    "days": 2
    },
    "power": 80
   },
@@ -2327,7 +2384,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "文档": 25
+    "文档": 26
    },
    "power": 79
   },
@@ -2346,7 +2403,7 @@
     "ecosystem": 75,
     "creative": 70
    },
-   "agent": 66,
+   "agent": 67,
    "brief": "SciCode 57.4，HLE 45.5",
    "updated_at": "2026-09-01",
    "price": {
@@ -2354,47 +2411,6 @@
     "out": 4.25,
     "blended": 2.0,
     "ctx": 1048576
-   },
-   "power": 79
-  },
-  {
-   "name": "Qwen3.8-27B",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 70,
-    "coding": 77,
-    "chinese": 82,
-    "multimodal": 69,
-    "longtext": 89,
-    "cost": 82,
-    "speed": 74,
-    "privacy": 85,
-    "ecosystem": 84,
-    "creative": 82
-   },
-   "agent": 71,
-   "brief": "lb_code 69.3，lb_reason 80.0",
-   "updated_at": "2026-08-24",
-   "tier": {
-    "key": "qwen",
-    "label": "思考开关",
-    "how": "深度思考模式可以开关",
-    "advice": "客服、摘要这类关掉，解题和写代码再开",
-    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
-   },
-   "price": {
-    "in": 0.06,
-    "out": 1.96,
-    "blended": 0.535,
-    "ctx": 1024000
-   },
-   "boards": {
-    "文档": 26,
-    "开源": 16
-   },
-   "open": {
-    "open": true,
-    "license": "Apache-2.0"
    },
    "power": 79
   },
@@ -2413,7 +2429,7 @@
     "ecosystem": 80,
     "creative": 73
    },
-   "agent": 76,
+   "agent": 77,
    "brief": "ProofBench 77.0，Code Migration 44.4",
    "updated_at": "2026-09-18",
    "tier": {
@@ -2430,7 +2446,7 @@
     "ctx": 1000000
    },
    "boards": {
-    "文档": 27
+    "文档": 28
    },
    "power": 79
   },
@@ -2439,7 +2455,7 @@
    "vendor": "海外",
    "score": {
     "reasoning": 57,
-    "coding": 73,
+    "coding": 74,
     "chinese": 80,
     "multimodal": 76,
     "longtext": 81,
@@ -2472,7 +2488,7 @@
    "vendor": "海外",
    "score": {
     "reasoning": 71,
-    "coding": 79,
+    "coding": 80,
     "chinese": 75,
     "multimodal": 85,
     "longtext": 86,
@@ -2483,7 +2499,7 @@
     "creative": 75
    },
    "agent": 70,
-   "brief": "TB2.1 官方 81.6，GPQA 93.1",
+   "brief": "APEX-SWE 53.6，TB2.1 官方 81.6",
    "updated_at": "2026-09-18",
    "tier": {
     "key": "xai",
@@ -2497,49 +2513,6 @@
     "out": 6.0,
     "blended": 3.0,
     "ctx": 500000
-   },
-   "power": 79
-  },
-  {
-   "name": "JT-4.1 Flash 236B A21B",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 74,
-    "coding": 78,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 84,
-    "cost": 76,
-    "speed": 75,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 70,
-   "brief": "HLE 43.6，SciCode 52.0",
-   "updated_at": "2026-09-18",
-   "power": 79
-  },
-  {
-   "name": "Agnes 2.5 Pro",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 69,
-    "coding": 77,
-    "chinese": 80,
-    "multimodal": 66,
-    "longtext": 91,
-    "cost": 97,
-    "speed": 84,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 56,
-   "brief": "TB2.1 官方 69.7，GPQA 90.5",
-   "updated_at": "2026-09-18",
-   "boards": {
-    "文档": 16
    },
    "power": 79
   },
@@ -2568,7 +2541,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "文档": 3,
+    "文档": 4,
     "开源": 3
    },
    "open": {
@@ -2654,7 +2627,7 @@
    "vendor": "海外",
    "score": {
     "reasoning": 72,
-    "coding": 74,
+    "coding": 75,
     "chinese": 80,
     "multimodal": 75,
     "longtext": 88,
@@ -2719,6 +2692,32 @@
    "power": 79
   },
   {
+   "name": "Muse Ember",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 73,
+    "coding": 78,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 75,
+   "brief": "APEX-SWE 52.9，LMArena Agent -1.2",
+   "updated_at": "2026-11-20",
+   "price": {
+    "in": 0.1,
+    "out": 0.5,
+    "blended": 0.2,
+    "ctx": 1048576
+   },
+   "power": 79
+  },
+  {
    "name": "Amazon Ergo",
    "vendor": "海外",
    "score": {
@@ -2748,10 +2747,10 @@
    },
    "hot": {
     "rank": 26,
-    "score": 0.71,
-    "as_of": "20261212",
-    "change": -31.1,
-    "days": 6
+    "score": 0.7,
+    "as_of": "20261213",
+    "change": -32.0,
+    "days": 7
    },
    "power": 79
   },
@@ -2778,9 +2777,6 @@
     "out": 3.0,
     "blended": 1.5,
     "ctx": 1048576
-   },
-   "boards": {
-    "Agent": 28
    },
    "power": 79
   },
@@ -2836,7 +2832,6 @@
     "ctx": 1048576
    },
    "boards": {
-    "Agent": 29,
     "开源": 9
    },
    "open": {
@@ -2882,6 +2877,42 @@
    "open": {
     "open": true,
     "license": "MIT"
+   },
+   "power": 78
+  },
+  {
+   "name": "Grok 4.6",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 74,
+    "coding": 82,
+    "chinese": 77,
+    "multimodal": 73,
+    "longtext": 87,
+    "cost": 74,
+    "speed": 78,
+    "privacy": 71,
+    "ecosystem": 78,
+    "creative": 78
+   },
+   "agent": 76,
+   "brief": "APEX-SWE 57.7，GPQA 94.9",
+   "updated_at": "2026-09-01",
+   "tier": {
+    "key": "xai",
+    "label": "推理档位",
+    "how": "推理强度可以调",
+    "advice": "默认档够用，难题再往上调",
+    "why": "推理强度越高，响应越慢、消耗越大"
+   },
+   "price": {
+    "in": 2.0,
+    "out": 6.0,
+    "blended": 3.0,
+    "ctx": 500000
+   },
+   "boards": {
+    "编程": 30
    },
    "power": 78
   },
@@ -3013,6 +3044,39 @@
    "power": 78
   },
   {
+   "name": "Beam",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 68,
+    "coding": 76,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 68,
+   "brief": "TB2.1 官方 80.1，APEX-SWE 41.6",
+   "updated_at": "2026-10-08",
+   "price": {
+    "in": 0.3,
+    "out": 1.0,
+    "blended": 0.475,
+    "ctx": 1048576
+   },
+   "boards": {
+    "开源": 20
+   },
+   "open": {
+    "open": true,
+    "license": "Apache 2.0"
+   },
+   "power": 78
+  },
+  {
    "name": "Qwen3.8-Omni-Flash",
    "vendor": "国产",
    "score": {
@@ -3086,11 +3150,11 @@
    "power": 78
   },
   {
-   "name": "Muse Ember",
-   "vendor": "海外",
+   "name": "mercury-3",
+   "vendor": "未知",
    "score": {
     "reasoning": 73,
-    "coding": 74,
+    "coding": 72,
     "chinese": 80,
     "multimodal": 75,
     "longtext": 85,
@@ -3101,14 +3165,8 @@
     "creative": 78
    },
    "agent": 75,
-   "brief": "Vibe Code 64.0，LMArena Agent -0.8",
+   "brief": "Legal Research 33.6，APEX-SWE 43.1",
    "updated_at": "2026-11-20",
-   "price": {
-    "in": 0.1,
-    "out": 0.5,
-    "blended": 0.2,
-    "ctx": 1048576
-   },
    "power": 78
   },
   {
@@ -3126,7 +3184,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 69,
+   "agent": 70,
    "brief": "MysteryMechanism 23.0，ProgramBench 0.5",
    "updated_at": "2026-11-20",
    "price": {
@@ -3198,13 +3256,13 @@
    "power": 78
   },
   {
-   "name": "Qwen4-35B-A3B",
+   "name": "GLM-5.4",
    "vendor": "国产",
    "score": {
-    "reasoning": 71,
-    "coding": 76,
+    "reasoning": 79,
+    "coding": 82,
     "chinese": 80,
-    "multimodal": 75,
+    "multimodal": 60,
     "longtext": 85,
     "cost": 77,
     "speed": 75,
@@ -3212,21 +3270,24 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 75,
-   "brief": "lb_code 77.8，TB Science (AA) 5.2",
-   "updated_at": "2026-12-06",
+   "agent": 76,
+   "brief": "LMArena Code 1690.5，HLE-Diamond 36.9",
+   "updated_at": "2026-11-20",
    "tier": {
-    "key": "qwen",
+    "key": "zhipu",
     "label": "思考开关",
     "how": "深度思考模式可以开关",
-    "advice": "客服、摘要这类关掉，解题和写代码再开",
-    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
+    "advice": "常规任务关掉，复杂推理再开",
+    "why": "开着思考会拉长响应时间，简单任务上不划算"
    },
    "price": {
-    "in": 0.024,
-    "out": 0.144,
-    "blended": 0.054,
+    "in": 1.4,
+    "out": 4.4,
+    "blended": 2.15,
     "ctx": 1048576
+   },
+   "boards": {
+    "科学": 24
    },
    "power": 78
   },
@@ -3246,7 +3307,7 @@
     "creative": 78
    },
    "agent": 70,
-   "brief": "DeepSWE 72.1，TB Science (AA) 19.0",
+   "brief": "TB Science (AA) 19.0，DeepSWE 72.1",
    "updated_at": "2026-11-20",
    "price": {
     "in": 0.3,
@@ -3283,39 +3344,6 @@
    "power": 78
   },
   {
-   "name": "Grok 4.6",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 74,
-    "coding": 81,
-    "chinese": 77,
-    "multimodal": 73,
-    "longtext": 87,
-    "cost": 74,
-    "speed": 78,
-    "privacy": 71,
-    "ecosystem": 78,
-    "creative": 78
-   },
-   "agent": 76,
-   "brief": "GPQA 94.9，Code Migration 44.6",
-   "updated_at": "2026-09-01",
-   "tier": {
-    "key": "xai",
-    "label": "推理档位",
-    "how": "推理强度可以调",
-    "advice": "默认档够用，难题再往上调",
-    "why": "推理强度越高，响应越慢、消耗越大"
-   },
-   "price": {
-    "in": 2.0,
-    "out": 6.0,
-    "blended": 3.0,
-    "ctx": 500000
-   },
-   "power": 77
-  },
-  {
    "name": "GLM-5.2",
    "vendor": "国产",
    "score": {
@@ -3347,7 +3375,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "开源": 10
+    "开源": 11
    },
    "open": {
     "open": true,
@@ -3362,7 +3390,7 @@
     "reasoning": 64,
     "coding": 70,
     "chinese": 80,
-    "multimodal": 63,
+    "multimodal": 66,
     "longtext": 81,
     "cost": 88,
     "speed": 91,
@@ -3370,7 +3398,7 @@
     "ecosystem": 80,
     "creative": 78
    },
-   "agent": 58,
+   "agent": 57,
    "brief": "ProgramBench 0.5，FrontierMath T4 17.1",
    "updated_at": "2026-09-18",
    "price": {
@@ -3386,6 +3414,26 @@
     "open": true,
     "license": "Apache-2.0"
    },
+   "power": 77
+  },
+  {
+   "name": "JT-4.1 Flash 236B A21B",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 74,
+    "coding": 78,
+    "chinese": 80,
+    "multimodal": 60,
+    "longtext": 84,
+    "cost": 76,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 70,
+   "brief": "HLE 43.6，SciCode 52.0",
+   "updated_at": "2026-09-18",
    "power": 77
   },
   {
@@ -3479,65 +3527,12 @@
     "ctx": 262144
    },
    "boards": {
-    "开源": 22
+    "开源": 23
    },
    "open": {
     "open": true,
     "license": "MIT"
    },
-   "power": 77
-  },
-  {
-   "name": "Beam",
-   "vendor": "海外",
-   "score": {
-    "reasoning": 68,
-    "coding": 71,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 85,
-    "cost": 77,
-    "speed": 75,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 68,
-   "brief": "TB2.1 官方 80.1，GPQA 90.6",
-   "updated_at": "2026-10-08",
-   "price": {
-    "in": 0.3,
-    "out": 1.0,
-    "blended": 0.475,
-    "ctx": 1048576
-   },
-   "boards": {
-    "开源": 23
-   },
-   "open": {
-    "open": true,
-    "license": "Apache 2.0"
-   },
-   "power": 77
-  },
-  {
-   "name": "mercury-3",
-   "vendor": "未知",
-   "score": {
-    "reasoning": 73,
-    "coding": 67,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 85,
-    "cost": 77,
-    "speed": 75,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 75,
-   "brief": "Legal Research 33.6 前三，Vibe Code 42.3",
-   "updated_at": "2026-11-20",
    "power": 77
   },
   {
@@ -3563,6 +3558,39 @@
     "out": 1.875,
     "blended": 0.5813,
     "ctx": 262144
+   },
+   "power": 77
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 71,
+    "coding": 76,
+    "chinese": 80,
+    "multimodal": 69,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 75,
+   "brief": "lb_code 77.8，TB Science (AA) 5.2",
+   "updated_at": "2026-12-06",
+   "tier": {
+    "key": "qwen",
+    "label": "思考开关",
+    "how": "深度思考模式可以开关",
+    "advice": "客服、摘要这类关掉，解题和写代码再开",
+    "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
+   },
+   "price": {
+    "in": 0.024,
+    "out": 0.144,
+    "blended": 0.054,
+    "ctx": 1048576
    },
    "power": 77
   },
@@ -3716,8 +3744,8 @@
     "ecosystem": 79,
     "creative": 72
    },
-   "agent": 69,
-   "brief": "GPQA 90.9，LMArena Agent -8.3",
+   "agent": 68,
+   "brief": "GPQA 90.9，LMArena Agent -10.1",
    "updated_at": "2026-08-24",
    "tier": {
     "key": "tencent",
@@ -3727,7 +3755,7 @@
     "why": "思考模式消耗更高，简单场景没必要"
    },
    "boards": {
-    "开源": 20
+    "开源": 21
    },
    "open": {
     "open": true,
@@ -3778,7 +3806,7 @@
     "creative": 78
    },
    "agent": 22,
-   "brief": "TB2.1 官方 39.0，HLE 29.6",
+   "brief": "TB2.1 官方 39.0，GPQA 85.7",
    "updated_at": "2026-09-18",
    "open": {
     "open": true,
@@ -3831,7 +3859,7 @@
     "ecosystem": 80,
     "creative": 72
    },
-   "agent": 67,
+   "agent": 66,
    "brief": "Code Migration 12.9，GPQA 90.0",
    "updated_at": "2026-09-18",
    "tier": {
@@ -3894,7 +3922,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "开源": 12
+    "开源": 13
    },
    "open": {
     "open": true,
@@ -3947,9 +3975,9 @@
    "vendor": "国产",
    "score": {
     "reasoning": 68,
-    "coding": 72,
+    "coding": 73,
     "chinese": 70,
-    "multimodal": 75,
+    "multimodal": 69,
     "longtext": 91,
     "cost": 88,
     "speed": 81,
@@ -3958,7 +3986,7 @@
     "creative": 65
    },
    "agent": 65,
-   "brief": "GPQA 92.9，Code Migration 19.9",
+   "brief": "GPQA 92.9，APEX-SWE 34.6",
    "updated_at": "2026-08-24",
    "price": {
     "in": 0.3,
@@ -3967,7 +3995,7 @@
     "ctx": 1048576
    },
    "boards": {
-    "文档": 13,
+    "文档": 14,
     "开源": 18
    },
    "open": {
@@ -4293,30 +4321,6 @@
    "power": 72
   },
   {
-   "name": "G9v3-3B",
-   "vendor": "国产",
-   "score": {
-    "reasoning": 46,
-    "coding": 67,
-    "chinese": 80,
-    "multimodal": 75,
-    "longtext": 60,
-    "cost": 77,
-    "speed": 75,
-    "privacy": 83,
-    "ecosystem": 80,
-    "creative": 78
-   },
-   "agent": 0,
-   "brief": "TB2.1 官方 6.0，HLE 4.5",
-   "updated_at": "2026-09-18",
-   "open": {
-    "open": true,
-    "license": "Apache-2.0"
-   },
-   "power": 72
-  },
-  {
    "name": "SenseNova Loop-9B-Preview",
    "vendor": "国产",
    "score": {
@@ -4439,11 +4443,35 @@
    "power": 71
   },
   {
+   "name": "G9v3-3B",
+   "vendor": "国产",
+   "score": {
+    "reasoning": 46,
+    "coding": 66,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 60,
+    "cost": 77,
+    "speed": 75,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 0,
+   "brief": "TB2.1 官方 6.0，HLE 4.5",
+   "updated_at": "2026-09-18",
+   "open": {
+    "open": true,
+    "license": "Apache-2.0"
+   },
+   "power": 71
+  },
+  {
    "name": "DiffusionGemma 26B A4B",
    "vendor": "海外",
    "score": {
     "reasoning": 48,
-    "coding": 67,
+    "coding": 66,
     "chinese": 80,
     "multimodal": 60,
     "longtext": 60,
@@ -4466,16 +4494,16 @@
  "leaders": {
   "_note": "各方向第一名，按选型分排；agent 一栏按榜单 Agent 执行分排",
   "reasoning": {
-   "name": "Claude Opus 5.5",
-   "vendor": "海外",
-   "score": 93,
-   "power": 88
-  },
-  "coding": {
    "name": "GPT-6.3 Astra",
    "vendor": "海外",
-   "score": 95,
-   "power": 82
+   "score": 94,
+   "power": 86
+  },
+  "coding": {
+   "name": "Claude Fable 5.2",
+   "vendor": "海外",
+   "score": 94,
+   "power": 86
   },
   "chinese": {
    "name": "腾讯混元 Hy4 preview",
@@ -4490,10 +4518,10 @@
    "power": 88
   },
   "longtext": {
-   "name": "Kimi K3",
+   "name": "Step 5",
    "vendor": "国产",
    "score": 98,
-   "power": 81
+   "power": 83
   },
   "cost": {
    "name": "Nemotron 3.5 Lightning",
@@ -4517,7 +4545,7 @@
    "name": "GPT-6 Astra",
    "vendor": "海外",
    "score": 92,
-   "power": 87
+   "power": 85
   },
   "creative": {
    "name": "智谱 GLM-5.3-Flash",
