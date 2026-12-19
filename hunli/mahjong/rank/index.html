@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>麻将大王 · 排行榜</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    background: radial-gradient(circle at 50% 18%, #1a6b45 0%, #0e4a2f 52%, #083320 100%);
+    background-attachment: fixed; color: #fff; min-height: 100vh;
+    display: flex; justify-content: center;
+  }
+  .page { width: 100%; max-width: 500px; padding: 18px 14px 36px; display: flex; flex-direction: column; }
+  .brand { text-align: center; margin: 8px 0 18px; }
+  .brand h1 {
+    font-size: 32px; letter-spacing: 8px; padding-left: 8px;
+    background: linear-gradient(180deg, #FFF3C9 0%, #F0C466 55%, #C9963A 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 2px 0 rgba(0,0,0,.35));
+    font-family: 'STZhongsong','SimSun',serif; font-weight: bold;
+  }
+  .brand p { margin-top: 8px; font-size: 13px; color: rgba(255,233,184,.72); letter-spacing: 2px; }
+  .card {
+    background: linear-gradient(180deg, #FFF9EC 0%, #FFF1D6 100%);
+    color: #5B3A28; border-radius: 20px; border: 3px solid #E9C36B;
+    box-shadow: 0 12px 30px rgba(0,0,0,.35); padding: 22px 18px;
+    font-family: 'STZhongsong','SimSun',serif;
+  }
+  .card h2 { font-size: 21px; text-align: center; color: #A50F22; letter-spacing: 2px; margin-bottom: 8px; }
+  .card .sub { text-align: center; font-size: 13px; color: #A8846B; margin-bottom: 16px; font-family: 'Microsoft YaHei',sans-serif; line-height: 1.6; }
+  input[type=password], input[type=text] {
+    width: 100%; padding: 13px 14px; font-size: 19px; letter-spacing: 2px;
+    border-radius: 12px; border: 2px solid #E3C6AC; outline: none;
+    background: #FFFDF8; color: #5B3A28; font-family: 'Microsoft YaHei',sans-serif;
+    text-align: center; -webkit-appearance: none;
+  }
+  input:focus { border-color: #C99A45; box-shadow: 0 0 0 3px rgba(233,195,107,.28); }
+  .btn {
+    display: block; width: 100%; margin-top: 16px; border: 0; cursor: pointer;
+    padding: 13px 18px; border-radius: 999px;
+    font-family: inherit; font-size: 18px; letter-spacing: 3px; font-weight: bold;
+    color: #7E0A1A; background: linear-gradient(180deg, #FFE9A8 0%, #F0C466 55%, #D9A23F 100%);
+    box-shadow: 0 4px 0 #8E5B14, 0 8px 16px rgba(0,0,0,.25);
+    transition: transform .06s, opacity .2s;
+  }
+  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #8E5B14; }
+  .btn:disabled { opacity: .5; }
+  .btn.small { font-size: 14px; padding: 10px 12px; margin-top: 10px; letter-spacing: 1px; }
+  .btn.danger { background: linear-gradient(180deg, #F5B5B5, #D96A6A); color: #5A0A0A; box-shadow: 0 4px 0 #8A2A2A; }
+  .msg { min-height: 20px; margin-top: 10px; font-size: 14px; color: #B3162A; text-align: center; font-family: 'Microsoft YaHei',sans-serif; }
+  .rank-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+  .rank-head h2 { flex: 1; text-align: left; }
+  .rank-head .count { font-size: 12px; color: #A8846B; font-family: 'Microsoft YaHei',sans-serif; }
+  .rank-list { margin-top: 8px; font-family: 'Microsoft YaHei',sans-serif; }
+  .rank-row {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 8px; border-radius: 10px;
+    border-bottom: 1px dashed #EAD7BE; font-size: 15px;
+  }
+  .rank-row:last-child { border-bottom: 0; }
+  .rank-row .rno {
+    width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 50%;
+    background: #EAD7BE; color: #8A6A52; font-weight: bold; font-size: 14px; flex: none;
+  }
+  .rank-row:nth-child(1) .rno { background: linear-gradient(180deg,#FFE9A8,#D9A23F); color: #7E0A1A; }
+  .rank-row:nth-child(2) .rno { background: linear-gradient(180deg,#F2F2F2,#BFC5CC); color: #444; }
+  .rank-row:nth-child(3) .rno { background: linear-gradient(180deg,#F6D2B0,#C98D5A); color: #5A2E10; }
+  .rank-row .rphone { flex: 1; font-family: 'Consolas','Microsoft YaHei',monospace; letter-spacing: .5px; color: #5B3A28; }
+  .rank-row .rscore { color: #B3162A; font-weight: bold; width: 52px; text-align: right; }
+  .rank-row .rtime { color: #8A6A52; width: 72px; text-align: right; font-family: 'Consolas','Microsoft YaHei',monospace; font-size: 13px; }
+  .empty { text-align: center; color: #A8846B; padding: 26px 0; font-size: 14px; font-family: 'Microsoft YaHei',sans-serif; }
+  .admin-box { margin-top: 16px; background: rgba(255,233,184,.1); border: 1px dashed rgba(255,233,184,.32); border-radius: 14px; padding: 14px; }
+  .admin-box h3 { font-size: 15px; color: #FFE9A8; letter-spacing: 2px; margin-bottom: 6px; font-family: 'STZhongsong','SimSun',serif; }
+  .admin-box p { font-size: 12px; color: rgba(255,233,184,.65); line-height: 1.6; margin-bottom: 10px; }
+  .admin-box input { background: rgba(255,253,248,.92); margin-bottom: 10px; }
+  .admin-box .btn { margin-top: 8px; }
+  a.admin-link {
+    display: block; margin-top: 10px; text-align: center; padding: 11px; border-radius: 999px;
+    border: 1.5px solid rgba(255,233,184,.5); color: #FFE9A8; text-decoration: none; font-size: 15px;
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="brand"><h1>排行榜</h1><p>麻将大王 · 新春喜宴</p></div>
+
+  <!-- 未公布：需要密钥 -->
+  <div class="card" id="lockCard">
+    <div style="text-align:center;font-size:40px;margin-bottom:8px">🔒</div>
+    <h2>排名尚未公布</h2>
+    <div class="sub">输入公布密钥后查看前十名<br>请输入主持人提供的密钥</div>
+    <input type="password" id="keyInput" inputmode="numeric" maxlength="20" placeholder="公布密钥" autocomplete="off">
+    <div class="msg" id="lockMsg"></div>
+    <button class="btn" id="unlockBtn">公布并查看排名</button>
+  </div>
+
+  <!-- 已公布：排行榜 -->
+  <div class="card hidden" id="rankCard">
+    <div class="rank-head">
+      <h2>前十名</h2>
+      <span class="count" id="totalCount"></span>
+    </div>
+    <div class="rank-list" id="rankList"></div>
+    <div style="font-size:12px;color:#A8846B;margin-top:10px;text-align:center;font-family:'Microsoft YaHei',sans-serif">只显示前十名 · 答对多者在前，同分用时短者在前</div>
+  </div>
+
+  <div class="admin-box hidden" id="adminBox">
+    <h3>主持人操作</h3>
+    <p>导出全部排名需要再次输入公布密钥；导出文件含所有有效成绩。</p>
+    <input type="password" id="adminKeyInput" inputmode="numeric" maxlength="20" placeholder="公布密钥" autocomplete="off">
+    <div class="msg" id="adminMsg" style="color:#FFB3B3"></div>
+    <a class="admin-link" id="exportLink" href="#" style="display:none">导出全部排名（CSV）</a>
+    <button class="btn small danger" id="lockBtn">重新锁定排名</button>
+  </div>
+
+  <a href="../" style="display:block;text-align:center;margin-top:20px;color:rgba(255,233,184,.7);font-size:13px;text-decoration:none">返回答题</a>
+</div>
+
+<script>document.write('<script src="../../cfg.js?v=' + Date.now() + '"><\/script>');</script>
+<script>
+(function(){
+  var API = (window.HUNLI_API || '').replace(/\/+$/, '');
+  var KEY_ADMIN = 'hunli_mh_admin_key';
+  var keyInput = document.getElementById('keyInput');
+  var lockMsg = document.getElementById('lockMsg');
+  var unlockBtn = document.getElementById('unlockBtn');
+  var lockCard = document.getElementById('lockCard');
+  var rankCard = document.getElementById('rankCard');
+  var rankList = document.getElementById('rankList');
+  var adminBox = document.getElementById('adminBox');
+  var totalCount = document.getElementById('totalCount');
+  var adminKeyInput = document.getElementById('adminKeyInput');
+  var adminMsg = document.getElementById('adminMsg');
+  var exportLink = document.getElementById('exportLink');
+  var lockBtn = document.getElementById('lockBtn');
+  var pollId = null;
+
+  function fmtTime(ms) {
+    var s = ms / 1000;
+    return (s < 60 ? s.toFixed(1) : Math.floor(s / 60) + '分' + Math.round(s % 60) + '秒') + (s < 60 ? '秒' : '');
+  }
+  function renderRank(data) {
+    lockCard.classList.add('hidden');
+    rankCard.classList.remove('hidden');
+    adminBox.classList.remove('hidden');
+    totalCount.textContent = '有效成绩 ' + data.total_counted + ' 人';
+    rankList.innerHTML = '';
+    if (!data.ranking || !data.ranking.length) {
+      rankList.innerHTML = '<div class="empty">暂时还没有人提交成绩</div>';
+      return;
+    }
+    data.ranking.forEach(function(r){
+      var row = document.createElement('div');
+      row.className = 'rank-row';
+      row.innerHTML = '<div class="rno">' + r.rank + '</div>' +
+        '<div class="rphone">' + r.phone + '</div>' +
+        '<div class="rscore">' + r.score + ' 分</div>' +
+        '<div class="rtime">' + fmtTime(r.elapsed_ms) + '</div>';
+      rankList.appendChild(row);
+    });
+  }
+  function refresh() {
+    return fetch(API + '/api/mahjong/rank').then(function(r){ return r.json(); }).then(function(d){
+      if (d.published) renderRank(d);
+      return d;
+    });
+  }
+  function startPoll() {
+    if (pollId) return;
+    pollId = setInterval(refresh, 8000);
+  }
+
+  unlockBtn.addEventListener('click', function(){
+    var key = keyInput.value.trim();
+    if (!key) { lockMsg.textContent = '请输入公布密钥'; return; }
+    unlockBtn.disabled = true;
+    lockMsg.textContent = '';
+    fetch(API + '/api/mahjong/rank/unlock', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ key: key })
+    }).then(function(r){
+      return r.json().then(function(d){ d._status = r.status; return d; });
+    }).then(function(d){
+      unlockBtn.disabled = false;
+      if (!d.ok) {
+        lockMsg.textContent = d.message || '密钥不对';
+        return;
+      }
+      sessionStorage.setItem(KEY_ADMIN, key);
+      adminKeyInput.value = key;
+      updateExportLink();
+      renderRank(d);
+      startPoll();
+    }).catch(function(){
+      unlockBtn.disabled = false;
+      lockMsg.textContent = '网络开小差了，请重试';
+    });
+  });
+  keyInput.addEventListener('keydown', function(e){ if (e.key === 'Enter') unlockBtn.click(); });
+
+  function updateExportLink() {
+    var key = adminKeyInput.value.trim() || sessionStorage.getItem(KEY_ADMIN) || '';
+    if (key) {
+      exportLink.href = API + '/api/mahjong/export?key=' + encodeURIComponent(key);
+      exportLink.style.display = 'block';
+    } else {
+      exportLink.style.display = 'none';
+    }
+  }
+  adminKeyInput.addEventListener('input', function(){
+    adminMsg.textContent = '';
+    updateExportLink();
+  });
+  // 导出用 JS 拉取后保存，避免浏览器整页跳转（后台隧道对页面跳转可能插提示页）
+  exportLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var key = adminKeyInput.value.trim() || sessionStorage.getItem(KEY_ADMIN) || '';
+    if (!key) { adminMsg.textContent = '先输入公布密钥'; return; }
+    adminMsg.textContent = '';
+    fetch(API + '/api/mahjong/export?key=' + encodeURIComponent(key), { cache: 'no-store' })
+      .then(function(r){
+        if (!r.ok) throw new Error('bad');
+        return r.blob();
+      })
+      .then(function(blob){
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'hunli_ranking.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function(){ URL.revokeObjectURL(url); }, 3000);
+      })
+      .catch(function(){
+        adminMsg.textContent = '导出失败：密钥不对或网络开小差了';
+      });
+  });
+
+  lockBtn.addEventListener('click', function(){
+    var key = adminKeyInput.value.trim() || sessionStorage.getItem(KEY_ADMIN) || '';
+    if (!key) { adminMsg.textContent = '先输入公布密钥'; return; }
+    fetch(API + '/api/mahjong/rank/lock', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ key: key })
+    }).then(function(r){ return r.json(); }).then(function(){
+      sessionStorage.removeItem(KEY_ADMIN);
+      if (pollId) { clearInterval(pollId); pollId = null; }
+      rankCard.classList.add('hidden');
+      adminBox.classList.add('hidden');
+      lockCard.classList.remove('hidden');
+      keyInput.value = '';
+      lockMsg.textContent = '';
+    }).catch(function(){ adminMsg.textContent = '网络开小差了'; });
+  });
+
+  // 初始
+  var savedKey = sessionStorage.getItem(KEY_ADMIN);
+  if (savedKey) { adminKeyInput.value = savedKey; updateExportLink(); }
+  refresh().then(function(d){
+    if (d && d.published) {
+      startPoll();
+    }
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

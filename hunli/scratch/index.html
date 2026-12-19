@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>冯译墺和陈紫泉祝愿您</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: 'STZhongsong', 'SimSun', 'Songti SC', 'Microsoft YaHei', serif;
+    background: radial-gradient(circle at 50% 18%, #C9182C 0%, #A50F22 46%, #7E0A1A 100%);
+    background-attachment: fixed;
+    color: #FFE9B8;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+    overflow-x: hidden;
+    user-select: none; -webkit-user-select: none;
+  }
+  .pattern {
+    position: fixed; inset: 0; opacity: .10; pointer-events: none;
+    background-image:
+      radial-gradient(circle at 20% 20%, #FFD98A 0 2px, transparent 3px),
+      radial-gradient(circle at 80% 40%, #FFD98A 0 2px, transparent 3px),
+      radial-gradient(circle at 40% 70%, #FFD98A 0 2px, transparent 3px),
+      radial-gradient(circle at 70% 90%, #FFD98A 0 2px, transparent 3px);
+    background-size: 90px 90px;
+  }
+  .page {
+    position: relative; z-index: 2;
+    width: 100%; max-width: 480px;
+    padding: 22px 18px 30px;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .frame {
+    position: fixed; inset: 12px; border: 2px solid rgba(233,195,107,.85);
+    border-radius: 22px; pointer-events: none; z-index: 1;
+  }
+  .frame::after {
+    content: ""; position: absolute; inset: 6px;
+    border: 1px solid rgba(233,195,107,.45); border-radius: 16px;
+  }
+  .lantern-row {
+    width: 100%; display: flex; justify-content: center; align-items: center; gap: 34px;
+    margin-top: 6px;
+  }
+  .xi-big {
+    font-size: 34px; color: #F6CF7A; letter-spacing: 14px; padding-left: 14px;
+    text-shadow: 0 2px 0 rgba(0,0,0,.18);
+  }
+  .title-names {
+    text-align: center; margin-top: 10px;
+    font-size: clamp(27px, 8.2vw, 40px); font-weight: bold; letter-spacing: 2px; line-height: 1.35;
+    background: linear-gradient(180deg, #FFF1C4 0%, #F7D078 45%, #D9A23F 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 2px 0 rgba(90,0,10,.55));
+  }
+  .title-names .amp { font-size: .62em; margin: 0 5px; }
+  .bless-line {
+    margin-top: 8px; display: inline-flex; align-items: center; gap: 12px;
+    font-size: 19px; letter-spacing: 7px; color: #FFE3A6; padding-left: 7px;
+  }
+  .bless-line::before, .bless-line::after {
+    content: ""; display: inline-block; width: 46px; height: 1px;
+    background: linear-gradient(90deg, transparent, #E9C36B, transparent);
+  }
+  .scratch-wrap {
+    position: relative; width: 100%; margin-top: 18px;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #FFF9EC 0%, #FFF1D6 100%);
+    border: 4px solid #F0C466;
+    box-shadow: 0 10px 26px rgba(40,0,6,.45), inset 0 0 0 4px #B3162A, inset 0 0 0 6px #E9C36B;
+    overflow: hidden;
+  }
+  .card-inner {
+    position: relative; width: 100%; aspect-ratio: 1.18 / 1;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 10px; padding: 14px;
+  }
+  .cloud-svg { opacity: .9; }
+  .blessing {
+    font-size: clamp(40px, 12vw, 58px); font-weight: bold; letter-spacing: 6px;
+    color: #B3162A; text-shadow: 0 2px 0 #F3D8A0; text-align: center;
+    padding-left: 6px;
+  }
+  .blessing-sub { font-size: 13px; letter-spacing: 4px; color: #B98A4E; }
+  #foil {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    touch-action: none; cursor: crosshair; display: block;
+    border-radius: 10px;
+  }
+  .hint {
+    margin-top: 15px; font-size: 16px; letter-spacing: 2px; color: #FFE3A6;
+    display: flex; align-items: center; gap: 6px; min-height: 24px;
+    text-align: center;
+  }
+  .btn {
+    margin-top: 16px; border: 0; cursor: pointer;
+    padding: 13px 34px; border-radius: 999px;
+    font-family: inherit; font-size: 18px; letter-spacing: 3px; font-weight: bold;
+    color: #7E0A1A;
+    background: linear-gradient(180deg, #FFE9A8 0%, #F0C466 55%, #D9A23F 100%);
+    box-shadow: 0 5px 0 #8E5B14, 0 10px 18px rgba(0,0,0,.3);
+    transition: transform .08s, box-shadow .08s;
+  }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #8E5B14, 0 5px 10px rgba(0,0,0,.3); }
+  .btn.hidden { display: none; }
+  .count { margin-top: auto; padding-top: 26px; font-size: 13px; letter-spacing: 1px; color: rgba(255,227,166,.72); font-family: 'Microsoft YaHei', sans-serif; }
+  .bottom-line { margin-top: 8px; font-size: 18px; letter-spacing: 8px; color: #F2CF86; padding-left: 8px; }
+  .overlay {
+    position: fixed; inset: 0; z-index: 10; display: none;
+    align-items: center; justify-content: center; padding: 24px;
+    background: rgba(60, 0, 8, .72); backdrop-filter: blur(3px);
+  }
+  .overlay.show { display: flex; }
+  .dialog {
+    width: 100%; max-width: 340px; border-radius: 20px; text-align: center;
+    padding: 34px 24px 28px; background: linear-gradient(180deg, #FFF9EC, #FFEFD0);
+    border: 3px solid #E9C36B; box-shadow: 0 18px 50px rgba(0,0,0,.5);
+    color: #7E0A1A;
+  }
+  .dialog .d-emoji { font-size: 40px; margin-bottom: 10px; }
+  .dialog h3 { font-size: 24px; letter-spacing: 2px; margin-bottom: 10px; }
+  .dialog p { font-size: 15px; line-height: 1.7; color: #8C5E1F; font-family: 'Microsoft YaHei', sans-serif; }
+  .dialog .btn { margin-top: 20px; font-size: 16px; padding: 11px 28px; }
+  .loading { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; background: #FFF6E3; color: #B3162A; font-size: 18px; letter-spacing: 2px; }
+  .loading.show { display: flex; }
+</style>
+</head>
+<body>
+  <div class="pattern"></div>
+  <div class="frame"></div>
+  <div class="page">
+    <div class="lantern-row">
+      <svg width="36" height="50" viewBox="0 0 70 96" fill="none">
+        <path d="M35 0v10" stroke="#E9C36B" stroke-width="3"/>
+        <ellipse cx="35" cy="42" rx="26" ry="30" fill="#D6202F" stroke="#F6CF7A" stroke-width="4"/>
+        <path d="M18 22c8 12 8 28 0 40M52 22c-8 12-8 28 0 40" stroke="#F6CF7A" stroke-width="2" opacity=".7"/>
+        <rect x="24" y="9" width="22" height="7" rx="2" fill="#F6CF7A"/>
+        <rect x="24" y="68" width="22" height="7" rx="2" fill="#F6CF7A"/>
+        <path d="M35 76v16M29 86l6 8 6-8" stroke="#F6CF7A" stroke-width="3" stroke-linecap="round"/>
+        <text x="35" y="51" text-anchor="middle" font-size="26" fill="#F6CF7A" font-family="STZhongsong,SimSun" font-weight="bold">囍</text>
+      </svg>
+      <div class="xi-big">囍</div>
+      <svg width="36" height="50" viewBox="0 0 70 96" fill="none">
+        <path d="M35 0v10" stroke="#E9C36B" stroke-width="3"/>
+        <ellipse cx="35" cy="42" rx="26" ry="30" fill="#D6202F" stroke="#F6CF7A" stroke-width="4"/>
+        <path d="M18 22c8 12 8 28 0 40M52 22c-8 12-8 28 0 40" stroke="#F6CF7A" stroke-width="2" opacity=".7"/>
+        <rect x="24" y="9" width="22" height="7" rx="2" fill="#F6CF7A"/>
+        <rect x="24" y="68" width="22" height="7" rx="2" fill="#F6CF7A"/>
+        <path d="M35 76v16M29 86l6 8 6-8" stroke="#F6CF7A" stroke-width="3" stroke-linecap="round"/>
+        <text x="35" y="51" text-anchor="middle" font-size="26" fill="#F6CF7A" font-family="STZhongsong,SimSun" font-weight="bold">囍</text>
+      </svg>
+    </div>
+
+    <div class="title-names">冯译墺<span class="amp">和</span>陈紫泉</div>
+    <div class="bless-line">祝愿您</div>
+    <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0">冯译墺和陈紫泉祝愿您</div>
+
+    <div class="scratch-wrap" id="wrap">
+      <div class="card-inner">
+        <svg class="cloud-svg" width="78" height="38" viewBox="0 0 92 44" fill="none" stroke="#C99A45" stroke-width="2.5" stroke-linecap="round">
+          <path d="M12 32c-8 0-10-10-2-13 1-8 11-11 16-5 4-8 16-8 19 0 8-3 15 4 12 11 7 2 7 7 0 7H12z"/>
+          <path d="M24 38h48" opacity=".5"/>
+        </svg>
+        <div class="blessing" id="blessing">摸一摸</div>
+        <div class="blessing-sub" id="blessSub">百年好合 · 永结同心</div>
+      </div>
+      <canvas id="foil"></canvas>
+      <div class="loading" id="loading">正在准备祝福…</div>
+    </div>
+
+    <div class="hint" id="hint">👆 按住金色区域 用手指涂抹刮开</div>
+    <button class="btn hidden" id="againBtn">再 刮 一 张</button>
+
+    <div class="count" id="count">今日已有 0 位亲友刮开祝福</div>
+    <div class="bottom-line">百年好合  永结同心</div>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="dialog">
+      <div class="d-emoji" id="dEmoji">🎉</div>
+      <h3 id="dTitle">今日祝福已全部送出</h3>
+      <p id="dText">谢谢各位亲友的祝福，愿大家喜乐常在。</p>
+      <button class="btn" id="dBtn">知道啦</button>
+    </div>
+  </div>
+
+<script>document.write('<script src="../cfg.js?v=' + Date.now() + '"><\/script>');</script>
+<script>
+(function(){
+  var API = (window.HUNLI_API || '').replace(/\/+$/, '');
+  var canvas = document.getElementById('foil');
+  var ctx = canvas.getContext('2d');
+  var blessingEl = document.getElementById('blessing');
+  var hintEl = document.getElementById('hint');
+  var againBtn = document.getElementById('againBtn');
+  var countEl = document.getElementById('count');
+  var loadingEl = document.getElementById('loading');
+  var overlay = document.getElementById('overlay');
+  var dBtn = document.getElementById('dBtn');
+
+  var drawing = false;
+  var finished = false;
+  var revealed = false;
+  var lastPt = null;
+  var checkTimer = null;
+  var currentRemaining = 0;
+
+  function setCount(n) {
+    countEl.textContent = '今日已有 ' + n + ' 位亲友刮开祝福';
+  }
+
+  function showDialog(title, text, emoji) {
+    document.getElementById('dTitle').textContent = title;
+    document.getElementById('dText').textContent = text;
+    document.getElementById('dEmoji').textContent = emoji || '🎉';
+    overlay.classList.add('show');
+  }
+  dBtn.addEventListener('click', function(){ overlay.classList.remove('show'); });
+
+  function sizeCanvas() {
+    var wrap = document.getElementById('wrap');
+    var rect = wrap.getBoundingClientRect();
+    var dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    canvas.width = Math.max(1, Math.round(rect.width * dpr));
+    canvas.height = Math.max(1, Math.round(rect.height * dpr));
+    canvas.style.width = rect.width + 'px';
+    canvas.style.height = rect.height + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function drawFoil() {
+    var w = canvas.width, h = canvas.height;
+    // 用 CSS 像素坐标绘制
+    var dpr = w / parseFloat(canvas.style.width);
+    var W = w / dpr, H = h / dpr;
+    ctx.save();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.clearRect(0, 0, W, H);
+
+    // 金属金底
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#F7DE9B');
+    g.addColorStop(0.38, '#D9AC4E');
+    g.addColorStop(0.62, '#F3D488');
+    g.addColorStop(1, '#C7963C');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    // 高光斜带
+    var gl = ctx.createLinearGradient(0, 0, W, 0);
+    gl.addColorStop(0, 'rgba(255,255,255,0)');
+    gl.addColorStop(0.25, 'rgba(255,255,255,.38)');
+    gl.addColorStop(0.42, 'rgba(255,255,255,0)');
+    gl.addColorStop(0.68, 'rgba(255,255,255,.22)');
+    gl.addColorStop(0.85, 'rgba(255,255,255,0)');
+    ctx.fillStyle = gl;
+    ctx.fillRect(0, 0, W, H);
+
+    // 内框
+    ctx.strokeStyle = 'rgba(255,248,224,.6)';
+    ctx.lineWidth = 3;
+    roundRect(ctx, 7, 7, W - 14, H - 14, 12);
+    ctx.stroke();
+
+    // 文字
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#7E0A1A';
+    ctx.font = 'bold ' + Math.min(40, W * 0.12) + 'px "STZhongsong","SimSun",serif';
+    ctx.fillText('刮 开 有 喜', W / 2, H * 0.42);
+
+    ctx.fillStyle = '#8C5E1F';
+    ctx.font = Math.min(17, W * 0.052) + 'px "STZhongsong","SimSun",serif';
+    ctx.fillText('用 手 指 涂 抹 刮 开', W / 2, H * 0.55);
+
+    // 铜钱
+    var cy = H * 0.70, cx = W / 2, r = Math.min(19, W * 0.06), gap = r * 2.5;
+    for (var i = -1; i <= 1; i++) {
+      var x = cx + i * gap;
+      ctx.beginPath();
+      ctx.arc(x, cy, r, 0, Math.PI * 2);
+      ctx.fillStyle = '#E8B94F';
+      ctx.fill();
+      ctx.strokeStyle = '#8C5E1F';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+      ctx.strokeStyle = '#7E0A1A';
+      ctx.lineWidth = 2.2;
+      ctx.strokeRect(x - r * 0.32, cy - r * 0.32, r * 0.64, r * 0.64);
+    }
+    ctx.restore();
+  }
+
+  function roundRect(c, x, y, w, h, r) {
+    c.beginPath();
+    c.moveTo(x + r, y);
+    c.arcTo(x + w, y, x + w, y + h, r);
+    c.arcTo(x + w, y + h, x, y + h, r);
+    c.arcTo(x, y + h, x, y, r);
+    c.arcTo(x, y, x + w, y, r);
+    c.closePath();
+  }
+
+  function eraseAt(clientX, clientY) {
+    if (finished || revealed) return;
+    var rect = canvas.getBoundingClientRect();
+    var x = clientX - rect.left;
+    var y = clientY - rect.top;
+    var radius = Math.max(rect.width * 0.095, 26);
+    ctx.save();
+    ctx.setTransform(canvas.width / rect.width, 0, 0, canvas.height / rect.height, 0, 0);
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.beginPath();
+    ctx.arc(x, y, radius, 0, Math.PI * 2);
+    ctx.fill();
+    if (lastPt) {
+      // 连续涂抹时补一段线，避免快速划动断点
+      ctx.lineWidth = radius * 2;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(lastPt.x, lastPt.y);
+      ctx.lineTo(x, y);
+      ctx.stroke();
+    }
+    ctx.restore();
+    lastPt = { x: x, y: y };
+  }
+
+  function erasedRatio() {
+    try {
+      var step = Math.max(4, Math.floor(canvas.width / 60));
+      var data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+      var total = 0, clear = 0;
+      for (var y = 0; y < canvas.height; y += step) {
+        for (var x = 0; x < canvas.width; x += step) {
+          var idx = (y * canvas.width + x) * 4 + 3;
+          total++;
+          if (data[idx] < 40) clear++;
+        }
+      }
+      return total ? clear / total : 0;
+    } catch (e) { return 0; }
+  }
+
+  function onDown(e) {
+    if (finished || revealed) return;
+    drawing = true;
+    lastPt = null;
+    var p = e.touches ? e.touches[0] : e;
+    eraseAt(p.clientX, p.clientY);
+    if (e.cancelable) e.preventDefault();
+  }
+  function onMove(e) {
+    if (!drawing || finished || revealed) return;
+    var p = e.touches ? e.touches[0] : e;
+    eraseAt(p.clientX, p.clientY);
+    if (e.cancelable) e.preventDefault();
+  }
+  function onUp() {
+    drawing = false;
+    lastPt = null;
+  }
+
+  canvas.addEventListener('pointerdown', onDown);
+  canvas.addEventListener('pointermove', onMove);
+  window.addEventListener('pointerup', onUp);
+  window.addEventListener('pointercancel', onUp);
+  canvas.addEventListener('touchstart', onDown, { passive: false });
+  canvas.addEventListener('touchmove', onMove, { passive: false });
+  canvas.addEventListener('touchend', onUp);
+
+  function reveal() {
+    if (revealed) return;
+    revealed = true;
+    finished = true;
+    canvas.style.transition = 'opacity .35s';
+    canvas.style.opacity = '0';
+    setTimeout(function(){ canvas.style.display = 'none'; }, 360);
+    hintEl.textContent = '✨ 愿这份祝福常伴左右';
+    if (currentRemaining > 0) {
+      againBtn.classList.remove('hidden');
+    }
+  }
+
+  checkTimer = setInterval(function(){
+    if (drawing && !finished && !revealed) {
+      if (erasedRatio() > 0.42) {
+        drawing = false;
+        reveal();
+      }
+    }
+  }, 180);
+
+  function newCard() {
+    if (revealed) {
+      // 重置
+      revealed = false;
+      finished = false;
+      againBtn.classList.add('hidden');
+      canvas.style.display = 'block';
+      canvas.style.transition = 'none';
+      canvas.style.opacity = '1';
+      hintEl.textContent = '👆 按住金色区域 用手指涂抹刮开';
+    }
+    loadingEl.classList.add('show');
+    fetch(API + '/api/scratch/draw', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        loadingEl.classList.remove('show');
+        if (d.sold_out) {
+          blessingEl.textContent = '祝福已送完';
+          document.getElementById('blessSub').textContent = '谢谢参与';
+          hintEl.textContent = '今日的祝福已经全部送出';
+          againBtn.classList.add('hidden');
+          canvas.style.display = 'none';
+          setCount(d.drawn || 0);
+          showDialog('今日祝福已全部送出', '谢谢各位亲友的祝福，愿大家喜乐常在。', '🧧');
+          return;
+        }
+        blessingEl.textContent = d.blessing;
+        document.getElementById('blessSub').textContent = '百年好合 · 永结同心';
+        currentRemaining = d.remaining_total;
+        setCount(d.drawn);
+        sizeCanvas();
+        drawFoil();
+        hintEl.textContent = '👆 按住金色区域 用手指涂抹刮开';
+      })
+      .catch(function(){
+        loadingEl.classList.remove('show');
+        hintEl.textContent = '网络开小差了，请稍后再试';
+      });
+  }
+
+  againBtn.addEventListener('click', function(){
+    newCard();
+  });
+
+  // 初始状态
+  fetch(API + '/api/scratch/status').then(function(r){ return r.json(); }).then(function(d){
+    setCount(d.drawn);
+    if (d.remaining_total <= 0) {
+      blessingEl.textContent = '祝福已送完';
+      hintEl.textContent = '今日的祝福已经全部送出';
+      canvas.style.display = 'none';
+      showDialog('今日祝福已全部送出', '谢谢各位亲友的祝福，愿大家喜乐常在。', '🧧');
+      return;
+    }
+    newCard();
+  }).catch(function(){ newCard(); });
+
+  window.addEventListener('resize', function(){
+    if (!finished && !revealed) {
+      sizeCanvas();
+      drawFoil();
+    }
+  });
+})();
+</script>
+</body>
+</html>
