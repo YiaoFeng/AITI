@@ -1,2 +1,2 @@
 /* 后端地址配置 —— 由 Hunli/start.py 自动写入，不要手改 */
-window.HUNLI_API = 'https://64f56ddf22500349-218-67-182-122.serveousercontent.com';
+window.HUNLI_API = 'https://f2ee672575c302da-218-67-182-122.serveousercontent.com';
