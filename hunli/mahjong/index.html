@@ -280,6 +280,7 @@
   var PHONE_RE = /^1[3-9]\d{9}$/;
   var KEY_PHONE = 'hunli_mh_phone';
   var KEY_TOKEN = 'hunli_mh_token';
+  var KEY_VERIFIED = 'hunli_mh_verified';
 
   var screens = {
     login: document.getElementById('screenLogin'),
@@ -301,9 +302,15 @@
   var lobbyMsg = document.getElementById('lobbyMsg');
   var startBtn = document.getElementById('startBtn');
 
+  // 没在本轮（本标签页会话）输过口令，不允许拿旧 token 直接续答
+  var savedToken = localStorage.getItem(KEY_TOKEN) || '';
+  if (sessionStorage.getItem(KEY_VERIFIED) !== '1') {
+    localStorage.removeItem(KEY_TOKEN);
+    savedToken = '';
+  }
   var state = {
     phone: localStorage.getItem(KEY_PHONE) || '',
-    token: localStorage.getItem(KEY_TOKEN) || '',
+    token: savedToken,
     questions: [],
     answers: {},   // qid -> [keys]
     idx: 0,
@@ -554,6 +561,7 @@
         lobbyMsg.textContent = d.message || '口令不对，等主持人公布后再试';
         return;
       }
+      try { sessionStorage.setItem(KEY_VERIFIED, '1'); } catch (e) {}
       enterGame(d);
     }).catch(function(){
       loading(false); startBtn.disabled = false;
