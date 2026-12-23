@@ -1,10 +1,10 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-22",
+ "generated_at": "2026-12-23",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261222",
+  "usage_as_of": "20261223",
   "boards_as_of": "20261221"
  },
  "dims": [
@@ -23,7 +23,7 @@
   "privacy": "由 本土化 70% + API稳定性 30% 推算（榜单无独立隐私维度）",
   "creative": "由 中文能力 45% + 实际调用 30% + 趋势热度 25% 推算（榜单无独立创意维度）"
  },
- "count": 117,
+ "count": 119,
  "models": [
   {
    "name": "DeepSeek V4.1 Flash",
@@ -66,10 +66,10 @@
    },
    "hot": {
     "rank": 1,
-    "score": 87.56,
-    "as_of": "20261222",
-    "change": 55.2,
-    "days": 97
+    "score": 83.29,
+    "as_of": "20261223",
+    "change": 47.6,
+    "days": 98
    },
    "open": {
     "open": true,
@@ -119,11 +119,11 @@
     "调用量": 6
    },
    "hot": {
-    "rank": 5,
-    "score": 18.74,
-    "as_of": "20261222",
-    "change": 242.0,
-    "days": 89
+    "rank": 6,
+    "score": 20.1,
+    "as_of": "20261223",
+    "change": 266.8,
+    "days": 90
    },
    "power": 88
   },
@@ -211,10 +211,10 @@
    },
    "hot": {
     "rank": 13,
-    "score": 2.63,
-    "as_of": "20261222",
-    "change": 78.9,
-    "days": 26
+    "score": 2.76,
+    "as_of": "20261223",
+    "change": 87.8,
+    "days": 27
    },
    "power": 88
   },
@@ -344,10 +344,10 @@
    },
    "hot": {
     "rank": 19,
-    "score": 1.38,
-    "as_of": "20261222",
-    "change": -22.9,
-    "days": 41
+    "score": 1.37,
+    "as_of": "20261223",
+    "change": -23.5,
+    "days": 42
    },
    "power": 87
   },
@@ -393,11 +393,11 @@
     "调用量": 12
    },
    "hot": {
-    "rank": 11,
-    "score": 3.49,
-    "as_of": "20261222",
-    "change": 34.7,
-    "days": 9
+    "rank": 12,
+    "score": 2.85,
+    "as_of": "20261223",
+    "change": 10.0,
+    "days": 10
    },
    "power": 87
   },
@@ -485,10 +485,10 @@
    },
    "hot": {
     "rank": 17,
-    "score": 2.06,
-    "as_of": "20261222",
-    "change": -21.7,
-    "days": 26
+    "score": 2.05,
+    "as_of": "20261223",
+    "change": -22.1,
+    "days": 27
    },
    "power": 86
   },
@@ -607,11 +607,11 @@
     "调用量": 11
    },
    "hot": {
-    "rank": 21,
-    "score": 1.22,
-    "as_of": "20261222",
-    "change": -90.6,
-    "days": 11
+    "rank": 18,
+    "score": 1.44,
+    "as_of": "20261223",
+    "change": -88.9,
+    "days": 12
    },
    "power": 86
   },
@@ -641,9 +641,9 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "price": {
-    "in": 0.034,
-    "out": 0.46,
-    "blended": 0.1405,
+    "in": 0.019,
+    "out": 0.13,
+    "blended": 0.0467,
     "ctx": 1048576
    },
    "boards": {
@@ -657,11 +657,11 @@
     "调用量": 4
    },
    "hot": {
-    "rank": 6,
-    "score": 17.97,
-    "as_of": "20261222",
-    "change": 56.3,
-    "days": 6
+    "rank": 3,
+    "score": 24.26,
+    "as_of": "20261223",
+    "change": 111.0,
+    "days": 7
    },
    "open": {
     "open": true,
@@ -918,9 +918,9 @@
     "why": "开着思考会拉长响应时间，简单任务上不划算"
    },
    "price": {
-    "in": 0.11,
-    "out": 0.6,
-    "blended": 0.2325,
+    "in": 0.075,
+    "out": 0.25,
+    "blended": 0.1187,
     "ctx": 1048576
    },
    "boards": {
@@ -928,11 +928,11 @@
     "调用量": 3
    },
    "hot": {
-    "rank": 3,
-    "score": 21.13,
-    "as_of": "20261222",
-    "change": -50.1,
-    "days": 89
+    "rank": 5,
+    "score": 21.5,
+    "as_of": "20261223",
+    "change": -49.3,
+    "days": 90
    },
    "open": {
     "open": true,
@@ -1025,10 +1025,10 @@
    },
    "hot": {
     "rank": 8,
-    "score": 10.06,
-    "as_of": "20261222",
-    "change": 331.8,
-    "days": 77
+    "score": 12.83,
+    "as_of": "20261223",
+    "change": 450.6,
+    "days": 78
    },
    "power": 84
   },
@@ -1092,9 +1092,9 @@
     "why": "档位越高，模型在内部推理上烧的 token 越多，账单也跟着涨"
    },
    "price": {
-    "in": 5.0,
-    "out": 30.0,
-    "blended": 11.25,
+    "in": 5.5,
+    "out": 33.0,
+    "blended": 12.375,
     "ctx": 1050000
    },
    "boards": {
@@ -1269,10 +1269,10 @@
    },
    "hot": {
     "rank": 2,
-    "score": 27.53,
-    "as_of": "20261222",
-    "change": 317.8,
-    "days": 89
+    "score": 39.45,
+    "as_of": "20261223",
+    "change": 498.6,
+    "days": 90
    },
    "power": 83
   },
@@ -1317,11 +1317,11 @@
     "调用量": 13
    },
    "hot": {
-    "rank": 12,
-    "score": 2.81,
-    "as_of": "20261222",
-    "change": -52.2,
-    "days": 77
+    "rank": 14,
+    "score": 2.43,
+    "as_of": "20261223",
+    "change": -58.7,
+    "days": 78
    },
    "power": 83
   },
@@ -1351,9 +1351,9 @@
     "why": "思考模式更慢更贵，长文本场景未必用得上"
    },
    "price": {
-    "in": 0.2298,
-    "out": 8.991,
-    "blended": 2.4201,
+    "in": 0.3,
+    "out": 8.0,
+    "blended": 2.225,
     "ctx": 1048576
    },
    "boards": {
@@ -1366,11 +1366,11 @@
     "调用量": 10
    },
    "hot": {
-    "rank": 14,
-    "score": 2.34,
-    "as_of": "20261222",
-    "change": -48.7,
-    "days": 54
+    "rank": 21,
+    "score": 1.2,
+    "as_of": "20261223",
+    "change": -73.7,
+    "days": 55
    },
    "power": 83
   },
@@ -1556,11 +1556,11 @@
     "调用量": 20
    },
    "hot": {
-    "rank": 20,
-    "score": 1.22,
-    "as_of": "20261222",
-    "change": -64.2,
-    "days": 89
+    "rank": 22,
+    "score": 1.16,
+    "as_of": "20261223",
+    "change": -66.0,
+    "days": 90
    },
    "open": {
     "open": true,
@@ -1979,6 +1979,13 @@
     "Agent": 30,
     "文档": 23
    },
+   "hot": {
+    "rank": 23,
+    "score": 1.14,
+    "as_of": "20261223",
+    "change": 418.2,
+    "days": 81
+   },
    "power": 81
   },
   {
@@ -2088,9 +2095,9 @@
     "why": "开着思考会拉长响应时间，简单任务上不划算"
    },
    "price": {
-    "in": 0.11,
-    "out": 0.6,
-    "blended": 0.2325,
+    "in": 0.075,
+    "out": 0.25,
+    "blended": 0.1187,
     "ctx": 1048576
    },
    "power": 81
@@ -2388,11 +2395,11 @@
     "调用量": 9
    },
    "hot": {
-    "rank": 9,
-    "score": 8.83,
-    "as_of": "20261222",
-    "change": 37.8,
-    "days": 68
+    "rank": 7,
+    "score": 12.9,
+    "as_of": "20261223",
+    "change": 101.2,
+    "days": 69
    },
    "power": 80
   },
@@ -2458,11 +2465,11 @@
     "调用量": 21
    },
    "hot": {
-    "rank": 23,
-    "score": 0.9,
-    "as_of": "20261222",
-    "change": -92.1,
-    "days": 62
+    "rank": 25,
+    "score": 0.85,
+    "as_of": "20261223",
+    "change": -92.6,
+    "days": 63
    },
    "power": 80
   },
@@ -2576,12 +2583,6 @@
    "agent": 73,
    "brief": "HLE 23.7，SciCode 42.0",
    "updated_at": "2026-09-18",
-   "price": {
-    "in": 0.021,
-    "out": 0.063,
-    "blended": 0.0315,
-    "ctx": 262144
-   },
    "boards": {
     "开源": 23
    },
@@ -2703,12 +2704,6 @@
    "agent": 65,
    "brief": "Code Migration 1.8，HLE 22.6",
    "updated_at": "2026-10-06",
-   "price": {
-    "in": 0.021,
-    "out": 0.063,
-    "blended": 0.0315,
-    "ctx": 262144
-   },
    "power": 79
   },
   {
@@ -2972,9 +2967,9 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "price": {
-    "in": 0.034,
-    "out": 0.46,
-    "blended": 0.1405,
+    "in": 0.019,
+    "out": 0.13,
+    "blended": 0.0467,
     "ctx": 1048576
    },
    "boards": {
@@ -3260,9 +3255,9 @@
    "brief": "MysteryMechanism 23.0，ProgramBench 0.5",
    "updated_at": "2026-11-20",
    "price": {
-    "in": 0.0248,
-    "out": 0.099,
-    "blended": 0.0433,
+    "in": 0.06,
+    "out": 0.24,
+    "blended": 0.105,
     "ctx": 1048576
    },
    "power": 78
@@ -3784,6 +3779,77 @@
     "out": 1.28,
     "blended": 0.56,
     "ctx": 1000000
+   },
+   "power": 75
+  },
+  {
+   "name": "Claude Sonnet 5.6",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 57,
+    "coding": 56,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 77,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 50,
+   "brief": "",
+   "updated_at": "2026-12-23",
+   "tier": {
+    "key": "anthropic",
+    "label": "思考预算",
+    "how": "能给思考过程设一个 token 上限，也能整个关掉",
+    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
+    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+   },
+   "price": {
+    "in": 2.0,
+    "out": 10.0,
+    "blended": 4.0,
+    "ctx": 1000000
+   },
+   "power": 75
+  },
+  {
+   "name": "Claude Opus 5.6",
+   "vendor": "海外",
+   "score": {
+    "reasoning": 57,
+    "coding": 56,
+    "chinese": 80,
+    "multimodal": 75,
+    "longtext": 85,
+    "cost": 77,
+    "speed": 77,
+    "privacy": 83,
+    "ecosystem": 80,
+    "creative": 78
+   },
+   "agent": 50,
+   "brief": "",
+   "updated_at": "2026-12-23",
+   "tier": {
+    "key": "anthropic",
+    "label": "思考预算",
+    "how": "能给思考过程设一个 token 上限，也能整个关掉",
+    "advice": "闲聊和简单问答关掉思考，写代码、读长文再打开",
+    "why": "开着思考回复会明显变慢，token 消耗也跟着翻上去"
+   },
+   "price": {
+    "in": 4.0,
+    "out": 20.0,
+    "blended": 8.0,
+    "ctx": 1000000
+   },
+   "hot": {
+    "rank": 15,
+    "score": 2.34,
+    "as_of": "20261223"
    },
    "power": 75
   },
