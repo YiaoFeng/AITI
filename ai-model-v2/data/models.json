@@ -1,10 +1,10 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-24",
+ "generated_at": "2026-12-25",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261224",
+  "usage_as_of": "20261225",
   "boards_as_of": "20261221"
  },
  "dims": [
@@ -66,10 +66,10 @@
    },
    "hot": {
     "rank": 1,
-    "score": 83.05,
-    "as_of": "20261224",
-    "change": 47.2,
-    "days": 99
+    "score": 80.01,
+    "as_of": "20261225",
+    "change": 41.8,
+    "days": 100
    },
    "open": {
     "open": true,
@@ -119,11 +119,11 @@
     "调用量": 6
    },
    "hot": {
-    "rank": 6,
-    "score": 18.88,
-    "as_of": "20261224",
-    "change": 244.5,
-    "days": 91
+    "rank": 8,
+    "score": 14.38,
+    "as_of": "20261225",
+    "change": 162.4,
+    "days": 92
    },
    "power": 88
   },
@@ -210,11 +210,11 @@
     "调用量": 14
    },
    "hot": {
-    "rank": 15,
-    "score": 2.89,
-    "as_of": "20261224",
-    "change": 96.6,
-    "days": 28
+    "rank": 12,
+    "score": 3.28,
+    "as_of": "20261225",
+    "change": 123.1,
+    "days": 29
    },
    "power": 88
   },
@@ -386,11 +386,11 @@
     "调用量": 12
    },
    "hot": {
-    "rank": 14,
-    "score": 3.27,
-    "as_of": "20261224",
-    "change": 26.3,
-    "days": 11
+    "rank": 13,
+    "score": 2.97,
+    "as_of": "20261225",
+    "change": 14.7,
+    "days": 12
    },
    "power": 87
   },
@@ -477,11 +477,11 @@
     "调用量": 17
    },
    "hot": {
-    "rank": 21,
-    "score": 0.99,
-    "as_of": "20261224",
-    "change": -62.4,
-    "days": 28
+    "rank": 22,
+    "score": 0.97,
+    "as_of": "20261225",
+    "change": -63.1,
+    "days": 29
    },
    "power": 86
   },
@@ -601,10 +601,10 @@
    },
    "hot": {
     "rank": 19,
-    "score": 1.65,
-    "as_of": "20261224",
-    "change": -87.3,
-    "days": 13
+    "score": 1.71,
+    "as_of": "20261225",
+    "change": -86.9,
+    "days": 14
    },
    "power": 86
   },
@@ -634,9 +634,9 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "price": {
-    "in": 0.02,
-    "out": 0.1,
-    "blended": 0.04,
+    "in": 0.013,
+    "out": 0.21,
+    "blended": 0.0622,
     "ctx": 1048576
    },
    "boards": {
@@ -651,10 +651,10 @@
    },
    "hot": {
     "rank": 4,
-    "score": 27.55,
-    "as_of": "20261224",
-    "change": 139.6,
-    "days": 8
+    "score": 31.86,
+    "as_of": "20261225",
+    "change": 177.0,
+    "days": 9
    },
    "open": {
     "open": true,
@@ -880,9 +880,11 @@
     "开源": 2
    },
    "hot": {
-    "rank": 24,
-    "score": 0.63,
-    "as_of": "20261224"
+    "rank": 21,
+    "score": 1.02,
+    "as_of": "20261225",
+    "change": 61.9,
+    "days": 1
    },
    "open": {
     "open": true,
@@ -926,11 +928,11 @@
     "调用量": 3
    },
    "hot": {
-    "rank": 2,
-    "score": 32.75,
-    "as_of": "20261224",
-    "change": -22.7,
-    "days": 91
+    "rank": 3,
+    "score": 32.91,
+    "as_of": "20261225",
+    "change": -22.3,
+    "days": 92
    },
    "open": {
     "open": true,
@@ -1022,11 +1024,11 @@
     "调用量": 7
    },
    "hot": {
-    "rank": 8,
-    "score": 11.34,
-    "as_of": "20261224",
-    "change": 386.7,
-    "days": 79
+    "rank": 11,
+    "score": 9.51,
+    "as_of": "20261225",
+    "change": 308.2,
+    "days": 80
    },
    "power": 84
   },
@@ -1266,11 +1268,11 @@
     "调用量": 2
    },
    "hot": {
-    "rank": 3,
-    "score": 32.43,
-    "as_of": "20261224",
-    "change": 392.1,
-    "days": 91
+    "rank": 2,
+    "score": 38.7,
+    "as_of": "20261225",
+    "change": 487.3,
+    "days": 92
    },
    "power": 83
   },
@@ -1315,11 +1317,11 @@
     "调用量": 13
    },
    "hot": {
-    "rank": 17,
-    "score": 2.25,
-    "as_of": "20261224",
-    "change": -61.7,
-    "days": 79
+    "rank": 14,
+    "score": 2.39,
+    "as_of": "20261225",
+    "change": -59.4,
+    "days": 80
    },
    "power": 83
   },
@@ -1364,11 +1366,11 @@
     "调用量": 10
    },
    "hot": {
-    "rank": 13,
-    "score": 3.5,
-    "as_of": "20261224",
-    "change": -23.2,
-    "days": 56
+    "rank": 18,
+    "score": 2.02,
+    "as_of": "20261225",
+    "change": -55.7,
+    "days": 57
    },
    "power": 83
   },
@@ -1544,9 +1546,9 @@
     "why": "开着思考会拉长响应时间，简单任务上不划算"
    },
    "price": {
-    "in": 0.0774,
-    "out": 1.554,
-    "blended": 0.4466,
+    "in": 0.45,
+    "out": 2.0,
+    "blended": 0.8375,
     "ctx": 1048576
    },
    "boards": {
@@ -1554,11 +1556,11 @@
     "调用量": 20
    },
    "hot": {
-    "rank": 11,
-    "score": 5.12,
-    "as_of": "20261224",
-    "change": 50.1,
-    "days": 91
+    "rank": 6,
+    "score": 15.78,
+    "as_of": "20261225",
+    "change": 362.8,
+    "days": 92
    },
    "open": {
     "open": true,
@@ -1978,11 +1980,11 @@
     "文档": 23
    },
    "hot": {
-    "rank": 12,
-    "score": 4.78,
-    "as_of": "20261224",
-    "change": 2072.7,
-    "days": 82
+    "rank": 15,
+    "score": 2.35,
+    "as_of": "20261225",
+    "change": 968.2,
+    "days": 83
    },
    "power": 81
   },
@@ -2393,11 +2395,11 @@
     "调用量": 9
    },
    "hot": {
-    "rank": 10,
-    "score": 10.81,
-    "as_of": "20261224",
-    "change": 68.6,
-    "days": 70
+    "rank": 9,
+    "score": 13.52,
+    "as_of": "20261225",
+    "change": 110.9,
+    "days": 71
    },
    "power": 80
   },
@@ -2463,11 +2465,11 @@
     "调用量": 21
    },
    "hot": {
-    "rank": 23,
-    "score": 0.83,
-    "as_of": "20261224",
-    "change": -92.8,
-    "days": 64
+    "rank": 24,
+    "score": 0.84,
+    "as_of": "20261225",
+    "change": -92.7,
+    "days": 65
    },
    "power": 80
   },
@@ -2965,9 +2967,9 @@
     "why": "Flash 便宜且快得多，拿 Pro 干简单活是最常见的浪费"
    },
    "price": {
-    "in": 0.02,
-    "out": 0.1,
-    "blended": 0.04,
+    "in": 0.013,
+    "out": 0.21,
+    "blended": 0.0622,
     "ctx": 1048576
    },
    "boards": {
@@ -3339,10 +3341,10 @@
    "brief": "ProgramBench 0.5，FrontierMath T4 17.1",
    "updated_at": "2026-09-18",
    "price": {
-    "in": 0.45,
-    "out": 1.2,
-    "blended": 0.6375,
-    "ctx": 524288
+    "in": 1.2,
+    "out": 5.0,
+    "blended": 2.15,
+    "ctx": 1048576
    },
    "open": {
     "open": true,
@@ -3845,11 +3847,11 @@
     "ctx": 1000000
    },
    "hot": {
-    "rank": 16,
-    "score": 2.39,
-    "as_of": "20261224",
-    "change": 2.1,
-    "days": 1
+    "rank": 17,
+    "score": 2.27,
+    "as_of": "20261225",
+    "change": -3.0,
+    "days": 2
    },
    "power": 75
   },
