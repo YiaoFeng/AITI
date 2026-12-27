@@ -1,10 +1,10 @@
 {
  "version": "1.1",
- "generated_at": "2026-12-26",
+ "generated_at": "2026-12-27",
  "source": "data/rankings/benchmarks.json + pricing.json + board_history.json + usage_history/ + open_models.json",
  "meta": {
   "price_source": "OpenRouter 公开标价（$/百万 token，blended=3:1 输入:输出）",
-  "usage_as_of": "20261226",
+  "usage_as_of": "20261227",
   "boards_as_of": "20261221"
  },
  "dims": [
@@ -66,10 +66,10 @@
    },
    "hot": {
     "rank": 1,
-    "score": 80.96,
-    "as_of": "20261226",
-    "change": 43.5,
-    "days": 101
+    "score": 77.77,
+    "as_of": "20261227",
+    "change": 37.8,
+    "days": 102
    },
    "open": {
     "open": true,
@@ -119,11 +119,11 @@
     "调用量": 6
    },
    "hot": {
-    "rank": 7,
-    "score": 14.23,
-    "as_of": "20261226",
-    "change": 159.7,
-    "days": 93
+    "rank": 5,
+    "score": 13.56,
+    "as_of": "20261227",
+    "change": 147.4,
+    "days": 94
    },
    "power": 88
   },
@@ -210,11 +210,11 @@
     "调用量": 14
    },
    "hot": {
-    "rank": 11,
-    "score": 4.12,
-    "as_of": "20261226",
-    "change": 180.3,
-    "days": 30
+    "rank": 16,
+    "score": 3.07,
+    "as_of": "20261227",
+    "change": 108.8,
+    "days": 31
    },
    "power": 88
   },
@@ -386,11 +386,11 @@
     "调用量": 12
    },
    "hot": {
-    "rank": 15,
-    "score": 2.99,
-    "as_of": "20261226",
-    "change": 15.4,
-    "days": 13
+    "rank": 12,
+    "score": 3.97,
+    "as_of": "20261227",
+    "change": 53.3,
+    "days": 14
    },
    "power": 87
   },
@@ -477,11 +477,11 @@
     "调用量": 17
    },
    "hot": {
-    "rank": 26,
-    "score": 0.91,
-    "as_of": "20261226",
-    "change": -65.4,
-    "days": 30
+    "rank": 21,
+    "score": 1.87,
+    "as_of": "20261227",
+    "change": -28.9,
+    "days": 31
    },
    "power": 86
   },
@@ -601,10 +601,10 @@
    },
    "hot": {
     "rank": 20,
-    "score": 1.81,
-    "as_of": "20261226",
-    "change": -86.1,
-    "days": 15
+    "score": 1.89,
+    "as_of": "20261227",
+    "change": -85.5,
+    "days": 16
    },
    "power": 86
   },
@@ -650,11 +650,11 @@
     "调用量": 4
    },
    "hot": {
-    "rank": 4,
-    "score": 25.14,
-    "as_of": "20261226",
-    "change": 118.6,
-    "days": 10
+    "rank": 3,
+    "score": 28.14,
+    "as_of": "20261227",
+    "change": 144.7,
+    "days": 11
    },
    "open": {
     "open": true,
@@ -880,11 +880,11 @@
     "开源": 2
    },
    "hot": {
-    "rank": 22,
-    "score": 1.17,
-    "as_of": "20261226",
-    "change": 85.7,
-    "days": 2
+    "rank": 24,
+    "score": 1.21,
+    "as_of": "20261227",
+    "change": 92.1,
+    "days": 3
    },
    "open": {
     "open": true,
@@ -928,11 +928,11 @@
     "调用量": 3
    },
    "hot": {
-    "rank": 3,
-    "score": 28.82,
-    "as_of": "20261226",
-    "change": -32.0,
-    "days": 93
+    "rank": 6,
+    "score": 13.23,
+    "as_of": "20261227",
+    "change": -68.8,
+    "days": 94
    },
    "open": {
     "open": true,
@@ -1025,10 +1025,10 @@
    },
    "hot": {
     "rank": 10,
-    "score": 6.94,
-    "as_of": "20261226",
-    "change": 197.9,
-    "days": 81
+    "score": 7.78,
+    "as_of": "20261227",
+    "change": 233.9,
+    "days": 82
    },
    "power": 84
   },
@@ -1269,10 +1269,10 @@
    },
    "hot": {
     "rank": 2,
-    "score": 31.8,
-    "as_of": "20261226",
-    "change": 382.5,
-    "days": 93
+    "score": 32.42,
+    "as_of": "20261227",
+    "change": 392.0,
+    "days": 94
    },
    "power": 83
   },
@@ -1317,11 +1317,11 @@
     "调用量": 13
    },
    "hot": {
-    "rank": 16,
-    "score": 2.42,
-    "as_of": "20261226",
-    "change": -58.8,
-    "days": 81
+    "rank": 15,
+    "score": 3.27,
+    "as_of": "20261227",
+    "change": -44.4,
+    "days": 82
    },
    "power": 83
   },
@@ -1366,11 +1366,11 @@
     "调用量": 10
    },
    "hot": {
-    "rank": 21,
-    "score": 1.36,
-    "as_of": "20261226",
-    "change": -70.2,
-    "days": 58
+    "rank": 23,
+    "score": 1.34,
+    "as_of": "20261227",
+    "change": -70.6,
+    "days": 59
    },
    "power": 83
   },
@@ -1556,11 +1556,11 @@
     "调用量": 20
    },
    "hot": {
-    "rank": 19,
-    "score": 1.94,
-    "as_of": "20261226",
-    "change": -43.1,
-    "days": 93
+    "rank": 25,
+    "score": 1.15,
+    "as_of": "20261227",
+    "change": -66.3,
+    "days": 94
    },
    "open": {
     "open": true,
@@ -1980,11 +1980,11 @@
     "文档": 23
    },
    "hot": {
-    "rank": 12,
-    "score": 4.07,
-    "as_of": "20261226",
-    "change": 1750.0,
-    "days": 84
+    "rank": 14,
+    "score": 3.3,
+    "as_of": "20261227",
+    "change": 1400.0,
+    "days": 85
    },
    "power": 81
   },
@@ -2121,9 +2121,9 @@
    "brief": "FrontierCode 2.0 26.2，AA-Briefcase 1545.0",
    "updated_at": "2026-12-19",
    "price": {
-    "in": 0.3,
+    "in": 0.29,
     "out": 1.2,
-    "blended": 0.525,
+    "blended": 0.5175,
     "ctx": 1048576
    },
    "boards": {
@@ -2158,9 +2158,9 @@
     "why": "开着更准，但更慢更贵，简单任务上纯属浪费"
    },
    "price": {
-    "in": 0.06,
-    "out": 1.96,
-    "blended": 0.535,
+    "in": 0.04,
+    "out": 2.3,
+    "blended": 0.605,
     "ctx": 1024000
    },
    "boards": {
@@ -2396,10 +2396,10 @@
    },
    "hot": {
     "rank": 9,
-    "score": 10.21,
-    "as_of": "20261226",
-    "change": 59.3,
-    "days": 72
+    "score": 8.3,
+    "as_of": "20261227",
+    "change": 29.5,
+    "days": 73
    },
    "power": 80
   },
@@ -2465,11 +2465,11 @@
     "调用量": 21
    },
    "hot": {
-    "rank": 27,
-    "score": 0.8,
-    "as_of": "20261226",
-    "change": -93.0,
-    "days": 66
+    "rank": 28,
+    "score": 0.77,
+    "as_of": "20261227",
+    "change": -93.3,
+    "days": 67
    },
    "power": 80
   },
@@ -2611,9 +2611,9 @@
    "brief": "SciCode 44.9，HLE 22.0",
    "updated_at": "2026-09-18",
    "price": {
-    "in": 0.3,
+    "in": 0.29,
     "out": 1.2,
-    "blended": 0.525,
+    "blended": 0.5175,
     "ctx": 1048576
    },
    "boards": {
@@ -3847,11 +3847,11 @@
     "ctx": 1000000
    },
    "hot": {
-    "rank": 18,
-    "score": 2.21,
-    "as_of": "20261226",
-    "change": -5.6,
-    "days": 3
+    "rank": 19,
+    "score": 2.12,
+    "as_of": "20261227",
+    "change": -9.4,
+    "days": 4
    },
    "power": 75
   },
